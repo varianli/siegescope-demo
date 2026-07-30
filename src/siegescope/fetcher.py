@@ -51,7 +51,7 @@ class OfficialSourceFetcher:
         self._client = client or httpx.Client(
             timeout=httpx.Timeout(timeout_seconds),
             follow_redirects=False,
-            headers={"User-Agent": "SiegeScope-Agent/0.1 (+local interview demo)"},
+            headers={"User-Agent": "SiegeScope-Agent/0.1 (+official-source intelligence)"},
         )
         self.max_bytes = max_bytes
         self.max_content_chars = max_content_chars

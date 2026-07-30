@@ -1,8 +1,8 @@
 # SiegeScope Agent
 
-一个可以真实运行、适合在游戏 Agent 策划面试中展示的射击游戏竞品更新系统。
+一个可持续运行的射击游戏竞品更新情报系统。
 
-## 面试与架构材料
+## 架构与工程文档
 
 - [Agent 架构说明](handbook/agent-architecture.md)
 - [Harness Engineering 说明](handbook/harness-engineering.md)
@@ -198,14 +198,6 @@ Bug Fix 默认进入附录，只有明显影响战术、武器行为或比赛规
 
 项目不保存 API Key，也不会把 Key 写入报告或轨迹。官方网页文本按“不可信输入”处理；Agent
 没有浏览器或任意工具权限，只能分析程序传入的正文。
-
-## 面试时可以这样介绍
-
-> 我做了一个射击游戏竞品更新 Multi-Agent。它把官方 Patch Notes 和 Designer's Notes
-> 分开处理：Extractor 负责事实与证据，Analyst 结合版本化项目画像做迁移分析，Reviewer
-> 独立检查事实、官方意图和推断是否混淆。审核不通过会定向返工，最多三轮；单个版本的
-> 格式异常也最多重试三次。它输出中文策划简报和完整执行轨迹，所以不只是聊天效果，而是可执行、可校验、
-> 可扩展的 Agent 工作流。
 
 ## GitHub Pages 共享 Demo
 

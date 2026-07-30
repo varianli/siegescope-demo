@@ -156,10 +156,10 @@ Reviewer 不负责润色，也不直接改结果。它只输出：
 
 | 入口 | 适合谁 | 能否重新生成 |
 |---|---|---|
-| Web Dashboard | 策划、产品、面试演示 | 完整服务可以 |
+| Web Dashboard | 策划、产品与运营团队 | 完整服务可以 |
 | CLI | 开发和批处理 | 可以 |
 | MCP Server | Codex、Cursor 等 IDE | 可以 |
-| GitHub Pages | 同事和面试官快速查看 | 只读 |
+| GitHub Pages | 团队成员和协作者快速查看 | 只读 |
 | JSON / Markdown | 二次加工与审计 | 不直接生成 |
 
 ## 这为什么算 Multi-Agent
@@ -184,8 +184,4 @@ Source Scout 和 Quality Gate 虽然显示在 Agent Loop 中，但它们刻意�
 - 完整流程使用 25 次模型调用；
 - Reviewer 审核通过；
 - v1.4.2 可单独展开 14 条问题修复。
-
-## 面试时的 90 秒讲法
-
-> 我做的是一个射击游戏竞品更新 Agent。它不会直接把 Patch Notes 丢给模型做一段摘要，而是先由本地 Source Scout 从白名单官方来源读取最近 N 次更新，再让 Extractor 按版本和分段抽取原子事实，每条事实都保留 before、after、来源和页面定位。Trend Analyst 会跨多个版本判断竞品是在强化竞技平衡、电竞化还是稳定性，并结合一个版本化项目画像判断哪些设计可以迁移。最后由独立 Evidence Reviewer 检查证据、事实和推断有没有混淆，发现问题就定向退回对应 Agent，最多自动返工 3 轮。结果会同时输出到网页、Markdown、JSON 和 MCP。我的重点不是只把模型接进来，而是用 Harness Engineering 把来源、结构、状态、重试、审核和评测都约束起来，让 Agent 的结果可复核、可恢复、也能控制成本。
 

@@ -18,7 +18,7 @@ def make_profile(version: str, summary: str) -> ProjectProfile:
         summary_zh=summary,
         core_rules=["5v5爆破", "回合制攻防"],
         design_priorities=["枪法反馈", "节奏清晰"],
-        constraints=["仅作面试原型参照，不代表真实内部项目"],
+        constraints=["仅作竞品分析参照，不代表真实内部项目"],
     )
 
 
