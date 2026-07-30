@@ -23,9 +23,48 @@ flowchart TD
     G --> J["JSON Run + Markdown Report"]
     J --> K["Web Dashboard"]
     J --> L["MCP Server"]
-    J --> M["GitHub Pages Demo"]
+    J --> M["GitHub Pages 静态快照"]
     N["版本化项目画像<br/>Long-term Memory"] --> E
 ```
+
+## 运行拓扑与访问边界
+
+Agent Core、Web Dashboard、CLI 和 MCP 共用同一套编排、项目画像与运行数据。它们是不同的
+入口，不是四套独立实现。GitHub Pages 则不运行 Agent Core，只读取提前导出的静态快照。
+
+```mermaid
+flowchart LR
+    subgraph HOST["运行 SiegeScope 的主机"]
+        WEB["Web API / Dashboard"]
+        MCP["STDIO MCP Adapter"]
+        CLI["CLI"]
+        CORE["Agent Core<br/>Source Scout + Agent Loop + Quality Gate"]
+        STORE["Run Store<br/>JSON / Markdown / Profile"]
+        WEB --> CORE
+        MCP --> CORE
+        CLI --> CORE
+        CORE --> STORE
+    end
+
+    LOCAL["本机浏览器<br/>127.0.0.1"] --> WEB
+    LAN["同一局域网浏览器<br/>192.168.x.x + 访问码"] --> WEB
+    IDE["同机 Codex / IDE"] --> MCP
+    CORE --> OFFICIAL["白名单官方来源"]
+    CORE --> MODEL["DeepSeek API"]
+    STORE --> EXPORT["静态导出"]
+    EXPORT --> PAGES["GitHub Pages"]
+    PUBLIC["互联网浏览器"] --> PAGES
+```
+
+这里有三条必须区分的边界：
+
+1. `127.0.0.1` 和 `localhost` 永远指向访问者自己的电脑，只能用于本机。
+2. `192.168.x.x` 是服务主机在局域网内的地址，只对同一可信网络开放，并要求主机持续运行。
+3. GitHub Pages 可以被公网访问，但没有 Python 后端和模型密钥，只能读取已发布结果。
+
+如果要让异地团队成员在网页上实时抓取和生成，需要把 Agent Core 与 Web API 部署为正式云端
+服务，并补充 HTTPS、账号权限、任务队列、持久化数据库、限流和云端 Secret 管理。不能把
+DeepSeek API Key 放到 GitHub Pages 或其他浏览器端代码中。
 
 ## 五个执行节点
 
@@ -154,13 +193,14 @@ Reviewer 不负责润色，也不直接改结果。它只输出：
 
 ## 对外交付方式
 
-| 入口 | 适合谁 | 能否重新生成 |
-|---|---|---|
-| Web Dashboard | 策划、产品与运营团队 | 完整服务可以 |
-| CLI | 开发和批处理 | 可以 |
-| MCP Server | Codex、Cursor 等 IDE | 可以 |
-| GitHub Pages | 团队成员和协作者快速查看 | 只读 |
-| JSON / Markdown | 二次加工与审计 | 不直接生成 |
+| 入口 | 运行位置 | 访问范围 | 能否重新生成 |
+|---|---|---|---|
+| Web Dashboard（本机） | 用户电脑 | 仅本机 `127.0.0.1` | 可以 |
+| Web Dashboard（LAN） | 一台持续运行的服务电脑 | 同一可信局域网 | 可以 |
+| CLI | 用户电脑或批处理主机 | 本机进程 | 可以 |
+| STDIO MCP | Codex / IDE 所在电脑 | 同机进程 | 可以 |
+| GitHub Pages | GitHub 静态托管 | 公网 | 只读 |
+| JSON / Markdown | 文件系统或后续存储 | 取决于文件分发方式 | 不直接生成 |
 
 ## 这为什么算 Multi-Agent
 
