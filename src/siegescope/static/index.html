@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta
+      name="description"
+      content="SiegeScope 射击游戏竞品更新 Multi-Agent 可视化看板"
+    >
+    <title>SiegeScope · 竞品库</title>
+    <link rel="stylesheet" href="/static/app.css?v=20260730-library9">
+    <script src="/static/app.js?v=20260730-library16" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">S</div>
+          <div>
+            <strong>SiegeScope</strong>
+            <span>COMPETITOR INTEL</span>
+          </div>
+        </div>
+
+        <nav class="primary-nav" aria-label="主导航">
+          <a class="nav-item active" href="#dashboard">
+            <span class="nav-icon">01</span>
+            总览
+          </a>
+          <a class="nav-item" href="#brief">
+            <span class="nav-icon">02</span>
+            最新简报
+          </a>
+          <a class="nav-item" href="#history">
+            <span class="nav-icon">03</span>
+            运行历史
+          </a>
+        </nav>
+
+        <section class="game-section" aria-labelledby="game-title">
+          <div class="section-label" id="game-title">竞品覆盖 · 最近 5 次</div>
+          <div id="game-list">
+            <p class="muted game-loading">读取官方来源目录…</p>
+          </div>
+        </section>
+
+        <div class="sidebar-footer">
+          <span class="system-dot"></span>
+          <div>
+            <strong>LOCAL CORE</strong>
+            <span>数据、画像与密钥留在本机</span>
+          </div>
+        </div>
+      </aside>
+
+      <main id="dashboard">
+        <header class="topbar">
+          <div class="topbar-brand">
+            <p class="eyebrow">MULTI-AGENT OPERATIONS</p>
+            <h1>竞品库</h1>
+          </div>
+          <section class="top-metrics" aria-label="最近一次运行指标">
+            <article class="top-metric">
+              <span>审核</span>
+              <strong id="kpi-status">—</strong>
+              <small id="kpi-revisions">尚无运行</small>
+            </article>
+            <article class="top-metric">
+              <span>事实</span>
+              <strong id="kpi-facts">—</strong>
+              <small id="kpi-main-facts">主简报 —</small>
+            </article>
+            <article class="top-metric">
+              <span>判断</span>
+              <strong id="kpi-analysis">—</strong>
+              <small id="kpi-intents">官方意图 —</small>
+            </article>
+            <article class="top-metric accent">
+              <span>调用</span>
+              <strong id="kpi-calls">—</strong>
+              <small>DeepSeek 模型调用</small>
+            </article>
+          </section>
+          <div class="top-actions">
+            <div class="refresh-chip" id="refresh-mode" title="页面每 3 秒检查一次本机状态">
+              <span class="live-dot"></span>
+              自动刷新 · 3s
+            </div>
+            <button class="button secondary" id="refresh-button" type="button">
+              刷新
+            </button>
+            <button class="button primary" id="scan-button" type="button">
+              生成 AI 简报
+            </button>
+          </div>
+        </header>
+
+        <section class="status-strip" aria-live="polite">
+          <div class="status-symbol" id="status-symbol">●</div>
+          <div class="status-copy">
+            <span id="job-status">正在连接本机 Agent…</span>
+            <small id="job-message">读取运行状态</small>
+          </div>
+          <div class="status-time">
+            <span>LAST SYNC</span>
+            <strong id="last-sync">--:--:--</strong>
+          </div>
+        </section>
+
+        <article class="panel pipeline-panel top-pipeline" id="pipeline-panel">
+          <div class="panel-heading">
+            <div>
+              <span class="panel-kicker">AGENT LOOP · VISIBLE EXECUTION</span>
+              <h2>Agent Loop 执行管线</h2>
+            </div>
+            <span class="run-meta" id="pipeline-meta">等待数据</span>
+          </div>
+          <div class="pipeline" id="pipeline">
+            <div class="agent-node" data-stage="scout">
+              <span class="agent-index">01</span>
+              <div>
+                <strong>Source Scout</strong>
+                <small>官方网址校验 + 正文抓取 · 0 次模型调用</small>
+              </div>
+              <span class="agent-light"></span>
+            </div>
+            <div class="pipeline-link" aria-hidden="true"></div>
+            <div class="agent-node" data-stage="extractor">
+              <span class="agent-index">02</span>
+              <div>
+                <strong>Extractor</strong>
+                <small>原子事实与官方意图</small>
+              </div>
+              <span class="agent-light"></span>
+            </div>
+            <div class="pipeline-link" aria-hidden="true"></div>
+            <div class="agent-node" data-stage="analyst">
+              <span class="agent-index">03</span>
+              <div>
+                <strong>Trend Analyst</strong>
+                <small>趋势与项目适配判断</small>
+              </div>
+              <span class="agent-light"></span>
+            </div>
+            <div class="pipeline-link" aria-hidden="true"></div>
+            <div class="agent-node" data-stage="reviewer">
+              <span class="agent-index">04</span>
+              <div>
+                <strong>Evidence Reviewer</strong>
+                <small>证据、边界与趋势审核</small>
+              </div>
+              <span class="agent-light"></span>
+            </div>
+            <div class="pipeline-link" aria-hidden="true"></div>
+            <div class="agent-node" data-stage="gate">
+              <span class="agent-index">05</span>
+              <div>
+                <strong>Quality Gate</strong>
+                <small>通过或定向返工</small>
+              </div>
+              <span class="agent-light"></span>
+            </div>
+          </div>
+          <div
+            class="extract-progress"
+            id="extract-progress"
+            role="status"
+            aria-live="polite"
+            hidden
+          >
+            <div class="extract-progress-head">
+              <strong id="extract-progress-label">逐版本抽取</strong>
+              <span id="extract-call-count">模型调用 0</span>
+            </div>
+            <div
+              class="extract-progress-track"
+              id="extract-progress-track"
+              role="progressbar"
+              aria-label="逐版本抽取进度"
+              aria-valuemin="0"
+              aria-valuemax="5"
+              aria-valuenow="0"
+            >
+              <span id="extract-progress-fill"></span>
+            </div>
+            <small id="extract-progress-detail">等待开始</small>
+          </div>
+          <div class="loop-rule">
+            <span aria-hidden="true">↳</span>
+            Reviewer 每轮主动找问题并定向退回对应 Agent；自动返工最多 3 轮，仍不通过才转人工。单个版本格式异常也最多重试 3 次。
+          </div>
+        </article>
+
+        <section class="panel evolution-panel" aria-labelledby="evolution-title">
+          <div class="panel-heading evolution-heading">
+            <div>
+              <span class="panel-kicker">VERSION EVOLUTION · OFFICIAL SOURCES</span>
+              <h2 id="evolution-title">
+                <span id="selected-game-name">竞品</span> · 更新演变
+              </h2>
+              <p id="evolution-subtitle">读取最近 5 次官方更新目录…</p>
+            </div>
+            <div class="evolution-actions">
+              <span class="state-badge catalogued" id="catalog-state">来源录入中</span>
+              <a
+                class="button ghost disabled"
+                id="official-index-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                官方更新页
+              </a>
+            </div>
+          </div>
+          <div class="version-timeline" id="version-timeline"></div>
+          <div class="trend-insight">
+            <div class="trend-summary">
+              <span class="trend-label">AI 趋势判断</span>
+              <strong id="trend-title">等待选择竞品</strong>
+              <p id="trend-copy">
+                先录入官方来源；只有运行 Agent Loop 并通过证据审核后，才会显示趋势结论。
+              </p>
+            </div>
+            <div class="trend-signals" id="trend-signal-list"></div>
+            <div class="source-themes">
+              <span>来源主题标签（非 AI 结论）</span>
+              <div class="tag-row" id="source-theme-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="workspace-grid">
+          <div class="workspace-main">
+            <article class="panel brief-panel" id="brief">
+              <div class="panel-heading brief-heading">
+                <div>
+                  <span class="panel-kicker">LATEST VERIFIED BRIEF</span>
+                  <h2 id="brief-title">等待加载最新简报</h2>
+                  <span class="brief-case" id="brief-case"></span>
+                  <p id="brief-summary">页面会从本机运行轨迹中读取结构化结果。</p>
+                </div>
+                <a class="button ghost disabled" id="report-link" href="#" target="_blank">
+                  打开 Markdown
+                </a>
+              </div>
+
+              <div class="tabs" role="tablist" aria-label="简报内容">
+                <button class="tab active" type="button" data-tab="overview" role="tab">
+                  一眼看懂
+                  <span id="tab-overview-count">0</span>
+                </button>
+                <button class="tab" type="button" data-tab="facts" role="tab">
+                  全部事实
+                  <span id="tab-facts-count">0</span>
+                </button>
+                <button class="tab" type="button" data-tab="intents" role="tab">
+                  官方意图
+                  <span id="tab-intents-count">0</span>
+                </button>
+                <button class="tab" type="button" data-tab="analysis" role="tab">
+                  Agent 判断
+                  <span id="tab-analysis-count">0</span>
+                </button>
+                <button class="tab" type="button" data-tab="trends" role="tab">
+                  趋势
+                  <span id="tab-trends-count">0</span>
+                </button>
+                <button class="tab" type="button" data-tab="trace" role="tab">
+                  审核轨迹
+                  <span id="tab-trace-count">0</span>
+                </button>
+              </div>
+
+              <div class="tab-content" id="tab-content">
+                <div class="empty-state">
+                  <strong>正在读取结构化报告</strong>
+                  <span>首次使用可先选择左侧竞品，再点击“生成 AI 简报”。</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="workspace-side">
+            <article class="panel profile-card">
+              <div class="panel-heading compact">
+                <div>
+                  <span class="panel-kicker">LONG-TERM MEMORY</span>
+                  <h2>项目画像</h2>
+                </div>
+                <span class="memory-badge">版本化</span>
+              </div>
+              <strong id="profile-name">读取中…</strong>
+              <p id="profile-summary">每次运行都从本地版本库读取，不依赖聊天记忆。</p>
+              <div class="profile-meta">
+                <span id="profile-id">—</span>
+                <span id="profile-version">—</span>
+              </div>
+            </article>
+
+            <article class="panel sources-card">
+              <div class="panel-heading compact">
+                <div>
+                  <span class="panel-kicker">OFFICIAL SOURCES</span>
+                  <h2>本次证据来源</h2>
+                </div>
+              </div>
+              <div id="source-list" class="source-list">
+                <p class="muted">等待运行数据</p>
+              </div>
+            </article>
+
+            <article class="panel history-card" id="history">
+              <div class="panel-heading compact">
+                <div>
+                  <span class="panel-kicker">RUN ARCHIVE</span>
+                  <h2>运行历史</h2>
+                </div>
+              </div>
+              <div id="run-list" class="run-list">
+                <p class="muted">读取中…</p>
+              </div>
+            </article>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="scan-dialog">
+      <form method="dialog" class="dialog-card">
+        <span class="dialog-kicker">COST CHECK</span>
+        <h2>分析 <span id="dialog-game-name">所选竞品</span> 的近期更新？</h2>
+        <p id="dialog-source-note">
+          系统会按你选择的数量逐版本抽取官方更新，再执行趋势分析和证据审核。
+          Reviewer 会主动发现问题并定向返工，自动循环最多 3 轮；整次运行不设固定调用总数。
+          同一版本输出异常最多重试 3 次。
+          本地语法修复、定时检查与去重不调用模型。
+        </p>
+        <div class="dialog-field">
+          <label for="update-limit">这次简报要分析最近多少次更新？</label>
+          <div class="number-input-wrap">
+            <input
+              id="update-limit"
+              type="number"
+              inputmode="numeric"
+              min="1"
+              step="1"
+              value="5"
+              required
+            >
+            <span>次更新</span>
+          </div>
+          <small id="update-limit-hint">可自行输入正整数；确认后才会调用模型</small>
+        </div>
+        <div class="dialog-actions">
+          <button class="button secondary" value="cancel">取消</button>
+          <button class="button primary" id="confirm-scan" value="default">
+            确认并运行
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="access-dialog">
+      <form method="dialog" class="dialog-card" id="access-form">
+        <span class="dialog-kicker">TEAM ACCESS</span>
+        <h2>输入团队访问码</h2>
+        <p>访问码只保留在当前网页内存中，刷新或关闭页面后会清除。</p>
+        <div class="dialog-field">
+          <label for="access-code">访问码</label>
+          <input id="access-code" type="password" autocomplete="off" required>
+        </div>
+        <p class="form-error" id="access-error"></p>
+        <div class="dialog-actions">
+          <button class="button primary" value="default">进入看板</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

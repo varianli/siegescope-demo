@@ -1,0 +1,2301 @@
+{
+  "data": {
+    "run_id": "pubg_recent5_20260730_20260730T074425819416Z",
+    "generated_at": "2026-07-30T07:44:25.819416+00:00",
+    "model": "deepseek-v4-flash",
+    "model_calls": 8,
+    "failure_trace": null,
+    "source_set_id": "pubg-recent-5",
+    "update_limit": 1,
+    "game_id": "pubg",
+    "source_metadata": [
+      {
+        "source_id": "pubg_20260714_422",
+        "role": "patch_fact",
+        "title": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS",
+        "url": "https://pubg.com/en/news/10459",
+        "retrieved_at": "2026-07-30T07:42:37.315983+00:00"
+      }
+    ],
+    "project_profile": {
+      "project_id": "cf-reference",
+      "version": "0.1",
+      "name": "CF 经典爆破模式（虚拟画像）",
+      "summary_zh": "用于面试原型的可编辑参照画像：强调快节奏回合制爆破、清晰枪法反馈、低理解门槛和团队攻防。它不代表任何真实内部项目资料。",
+      "core_rules": [
+        "以经典爆破为主要参照场景",
+        "回合制攻防与经济/装备选择共同塑造局内节奏",
+        "击杀、下包、拆包和时间压力形成主要胜负路径"
+      ],
+      "design_priorities": [
+        "枪法反馈直接且易读",
+        "规则学习成本可控",
+        "攻防节奏清晰",
+        "改动需要兼顾普通玩家可感知性和竞技空间"
+      ],
+      "constraints": [
+        "当前仅为虚拟画像，之后由用户替换",
+        "不假设拥有彩六式干员技能系统",
+        "不得把竞品官方意图直接当成自身项目结论",
+        "画像修改必须由用户显式发布新版本"
+      ]
+    },
+    "workflow": {
+      "case_id": "pubg_recent5_20260730",
+      "status": "passed",
+      "revision_rounds": 0,
+      "extraction": {
+        "summary_zh": "新增分步式基础训练，共17章，包含NPC引导、评分和奖励机制；更新42.2包含新手训练重做、主机图形模式选项、加载速度改进及主机按键变更；自定义预设可分配按键、B键关闭消息轮盘、泰戈与荣都区域及武器池调整、艾伦格名人堂更新、世界地图新增标签页、消息轮盘改进；消息轮盘、标记、动作轮盘改进，以及街机模式新增热区模式和单人死斗模式；更新42.2分段5/6包含：可加入进行中比赛、出生套件说明、服务时间、排位时间调整、次要密码按钮移除、部分图像变更、大厅画质优化、萨诺地图优化、战斗流畅度优化、新竞争者Glasya及其专属处决动作、猎人宝箱和档案员宝箱新增物品、生存通行证：新婚快乐，以及多项Bug修复；修复了多个外观显示问题，并改进了部分武器皮肤在低画质下的视觉效果。",
+        "facts": [
+          {
+            "id": "F-001",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "type",
+            "before": null,
+            "after": "step-by-step revamp",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Basic Training Revamp",
+                "excerpt": "A step-by-step Basic Training has been added for beginners."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-002",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "entry method",
+            "before": null,
+            "after": "Play → Training → Basic Training",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "You can enter the Basic Training the same way as before, via Play → Training → Basic Training"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-003",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "NPC partner",
+            "before": null,
+            "after": "provides voice and radio message guidance",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "In each chapter, an NPC partner will play alongside you, providing voice and radio message guidance and helping you complete your objectives"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-004",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "number of chapters",
+            "before": null,
+            "after": "17",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "The tutorial consists of 17 chapters."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-005",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "chapter progression rule",
+            "before": null,
+            "after": "Complete every checklist item in a chapter to advance to the next one; if eliminated, restart that chapter from the beginning",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "Complete every checklist item in a chapter to advance to the next one. If you are eliminated during a chapter, you will restart that chapter from the beginning"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-006",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "scoring system",
+            "before": null,
+            "after": "total score based on checklist results determines Clear Rank (B/A/S/S+)",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "Upon clearing each chapter, you will receive a total score based on your checklist results, which determines your Clear Rank (B/A/S/S+)"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-007",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "reward mechanism",
+            "before": null,
+            "after": "rewards granted based on Clear Rank upon returning to Lobby after completing a chapter",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "When you return to the Lobby after completing a chapter, rewards will be granted based on your Clear Rank"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-008",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "chapter list",
+            "before": null,
+            "after": "17 chapters covering basic movement, parachuting, weapon handling, shooting, looting, Blue Zone, throwables, armor, healing, radio messages, care package, reviving, Blue Chip, driving, and final shooting",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Training by Chapter",
+                "excerpt": "1 Basic movement controls ... 17 Shooting and eliminating enemies (4th)"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-009",
+            "category": "system",
+            "entity": "新手训练",
+            "field": "可用性",
+            "before": null,
+            "after": "所有玩家均可进入，不仅限于新玩家",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Beginner Training",
+                "excerpt": "Beginner Training is available to all players, not just new players"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-010",
+            "category": "system",
+            "entity": "新手训练",
+            "field": "任务机制",
+            "before": null,
+            "after": "任务从更新42.2后首次进入大厅开始，每天提供新任务，持续14天，所有任务需在30天内完成",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "Missions begin the first time you enter the Lobby after Update 42.2, with new missions given each day. Missions are provided through Day 14, and all missions must be completed within 30 days of starting Beginner Training."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-011",
+            "category": "system",
+            "entity": "新手训练",
+            "field": "奖励机制",
+            "before": null,
+            "after": "完成每日任务获得奖励，完成当天所有任务获得额外奖励",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "You will earn a reward each time you complete a daily mission, and completing all missions for that day will grant an additional reward"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-012",
+            "category": "system",
+            "entity": "新手训练",
+            "field": "旧奖励失效",
+            "before": null,
+            "after": "更新42.2上线后，之前未领取的教程奖励将无法再领取",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "Any previously unclaimed tutorial rewards will no longer be available after Update 42.2 goes live, so be sure to claim them before the update"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-013",
+            "category": "system",
+            "entity": "基础训练重做",
+            "field": "新增内容",
+            "before": null,
+            "after": "新增搭档NPC，提供语音指导和无线电消息",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 2/6",
+                "excerpt": "a “partner” NPC pairs up with the player as a duo, providing situational coaching through voice guidance and Radio Messages."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-014",
+            "category": "system",
+            "entity": "基础训练重做",
+            "field": "语音支持",
+            "before": null,
+            "after": "语音指导支持地区语言，无本地配音时使用英语配音加本地字幕",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 2/6",
+                "excerpt": "Voice guidance will be available in supported regional languages. Where local voice-over is unavailable, English voice-over will be paired with local-language subtitles."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-015",
+            "category": "system",
+            "entity": "基础训练重做",
+            "field": "等级系统",
+            "before": null,
+            "after": "新增清晰等级（B/A/S/S+）以鼓励重复游玩",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 2/6",
+                "excerpt": "Clear Ranks (B/A/S/S+) have been added to encourage repeat play and help players gauge their readiness for real matches."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-016",
+            "category": "graphics",
+            "entity": "主机图形模式",
+            "field": "新增选项",
+            "before": null,
+            "after": "新增分辨率优先（默认）和帧率优先两种模式",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Graphics Mode Options",
+                "excerpt": "Graphics Mode options are now available to support a higher-quality gameplay experience. Resolution Priority (Default) ... Framerate Priority"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-017",
+            "category": "graphics",
+            "entity": "分辨率优先模式",
+            "field": "特性",
+            "before": null,
+            "after": "优先图像清晰度和图形细节，稳定60 FPS，适用于所有显示环境",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Graphics Mode Options",
+                "excerpt": "Prioritizes image sharpness and graphical detail while maintaining stable performance at up to 60 FPS. Available on all display environments."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-018",
+            "category": "graphics",
+            "entity": "帧率优先模式",
+            "field": "特性",
+            "before": null,
+            "after": "优先更流畅的视觉效果和更灵敏的控制，支持高达120 FPS，仅适用于支持高刷新率（120Hz或更高）的显示器",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Graphics Mode Options",
+                "excerpt": "Prioritizes smoother visuals and more responsive controls, supporting up to 120 FPS. Available only on displays that support high refresh rates (120Hz or higher)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-019",
+            "category": "graphics",
+            "entity": "图形模式选项",
+            "field": "适用平台",
+            "before": null,
+            "after": "可在Xbox Series S、Xbox Series X、PlayStation®5、PlayStation®5 Pro上设置",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Graphics Mode Options",
+                "excerpt": "Graphics Mode options can be set on Xbox Series S, Xbox Series X, PlayStation®5, PlayStation®5 Pro"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-020",
+            "category": "graphics",
+            "entity": "帧率优先模式",
+            "field": "HDR要求",
+            "before": null,
+            "after": "根据显示环境，可能需要禁用HDR才能使帧率优先选项出现",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Graphics Mode Options",
+                "excerpt": "Depending on your display environment, you may need to disable HDR for the Frame Rate Priority option to appear."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-021",
+            "category": "performance",
+            "entity": "游戏外页面",
+            "field": "加载速度",
+            "before": null,
+            "after": "改进了某些游戏外页面的页面导航速度",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Out-Game: Loading Speed Improvements",
+                "excerpt": "Improved page navigation speed for certain out-game pages"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-022",
+            "category": "controls",
+            "entity": "主机按键",
+            "field": "无线电消息输入",
+            "before": "L3",
+            "after": "R3",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "On the Inventory screen, the Radio Message input has been changed from L3 to R3."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-023",
+            "category": "controls",
+            "entity": "主机按键",
+            "field": "使用物品/装备或更换武器配件/切换插槽",
+            "before": "R3",
+            "after": "L3",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "actions previously mapped to R3—using items, equipping or swapping weapon attachments, and switching slots—now use L3."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-024",
+            "category": "controls",
+            "entity": "主机按键",
+            "field": "更换武器插槽和访问出生岛外观预设",
+            "before": null,
+            "after": "需要长按L3",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "Changing weapon slots and accessing Starting Island outfit presets now require holding L3"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-025",
+            "category": "controls",
+            "entity": "主机按键（驾驶时）",
+            "field": "切换驾驶/瞄准模式",
+            "before": "长按R3",
+            "after": "按两次R3",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "While driving, the input for switching between Driver and Aim modes has been changed from R3 (hold) to pressing R3 twice"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-026",
+            "category": "controls",
+            "entity": "主机按键（预设类型C）",
+            "field": "视角切换功能",
+            "before": "长按R3",
+            "after": "长按方向键左",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "In Preset Type C, the perspective-switch function previously assigned to R3 (hold) has been changed to D-pad Left (hold)"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-027",
+            "category": "controls",
+            "entity": "主机世界地图",
+            "field": "光标移动和标记操作",
+            "before": null,
+            "after": "打开世界地图后，可用右摇杆移动虚拟光标，按R3放置标记和使用其他功能",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "When you open the World Map on console, you can now move the virtual cursor with the R Stick and press R3 to place markers and use other functions"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-028",
+            "category": "gameplay",
+            "entity": "custom preset",
+            "field": "input assignment",
+            "before": null,
+            "after": "玩家可为显示/隐藏队友标记和航线功能自行分配按键，无默认按键",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Custom Preset",
+                "excerpt": "When using a custom preset, you can now assign your own inputs for the two functions below. No default inputs are assigned"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-029",
+            "category": "gameplay",
+            "entity": "Radio Message Radial",
+            "field": "close behavior",
+            "before": null,
+            "after": "在消息轮盘打开时按B键会关闭它",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Custom Preset",
+                "excerpt": "Pressing the B button while the Radio Message Radial is open will now close it"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-030",
+            "category": "map",
+            "entity": "Taego - Go Dok area",
+            "field": "structure",
+            "before": null,
+            "after": "部分区域结构已调整",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego - Area Updates",
+                "excerpt": "Parts of the Go Dok area have been restructured"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-031",
+            "category": "map",
+            "entity": "Taego - Secret Room",
+            "field": "shelving layout",
+            "before": null,
+            "after": "货架布局已更改",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego - Secret Room",
+                "excerpt": "The shelving layout in the Secret Room has been changed"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-032",
+            "category": "loot",
+            "entity": "Taego - Secret Room",
+            "field": "spawnable items",
+            "before": null,
+            "after": "之前不刷新的物品现在可以刷新：Ghillie Suits, Pickaxe, Jammer Pack, Folded Shield, Mountain Bike, Mortar, Repair Kit, M79, Stun Gun, Zipline Gun, Emergency Cover Flare",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego - Secret Room",
+                "excerpt": "items that previously didn't spawn there can now spawn: Ghillie Suits, Pickaxe, Jammer Pack, Folded Shield, Mountain Bike, Mortar, Repair Kit, M79, Stun Gun, Zipline Gun, and Emergency Cover Flare"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-033",
+            "category": "loot",
+            "entity": "Taego - weapon spawn pool",
+            "field": "added weapons",
+            "before": null,
+            "after": "Vector, ACE32, M24, Kar98k, Micro UZI, UMP, S12K",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego - The weapon spawn pool has been changed",
+                "excerpt": "Added: Vector, ACE32, M24, Kar98k, Micro UZI, UMP, S12K"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-034",
+            "category": "loot",
+            "entity": "Taego - weapon spawn pool",
+            "field": "removed weapons",
+            "before": null,
+            "after": "K2, VSS, S686",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego - The weapon spawn pool has been changed",
+                "excerpt": "Removed: K2, VSS, S686"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-035",
+            "category": "map",
+            "entity": "Rondo",
+            "field": "area updates",
+            "before": null,
+            "after": "地图整体重做，新增道路，调整部分水域深度，调整难以利用的山脊线，移除外围利用率低的建筑，调整建筑布局并新增建筑",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo - Area Updates",
+                "excerpt": "Rondo has been reworked across the map... New roads have been added... water depth in certain areas has been adjusted... Slight adjustments have been made to certain ridgelines... Underutilized buildings in peripheral areas have been removed... placement and structure of certain buildings have been adjusted, and new buildings have been added"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-036",
+            "category": "loot",
+            "entity": "Rondo - Secret Room",
+            "field": "care package weapon spawn rule",
+            "before": "之前每个武器类别槽位都有几率刷新空投武器",
+            "after": "现在只有专用空投武器槽位有几率刷新空投武器",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo - Secret Room",
+                "excerpt": "Care Package weapons previously had a chance to spawn in each weapon category slot. They now have a chance to spawn only from the dedicated Care Package weapon slot"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-037",
+            "category": "loot",
+            "entity": "Rondo - weapon spawn pool",
+            "field": "added weapons",
+            "before": null,
+            "after": "S12K, UMP, MP5K, JS9",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo - The weapon spawn pool has been changed",
+                "excerpt": "Added: S12K, UMP, MP5K, JS9"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-038",
+            "category": "loot",
+            "entity": "Rondo - weapon spawn pool",
+            "field": "removed weapons",
+            "before": null,
+            "after": "VSS",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo - The weapon spawn pool has been changed",
+                "excerpt": "Removed: VSS"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-039",
+            "category": "cosmetic",
+            "entity": "Erangel - Hall of Fame",
+            "field": "content",
+            "before": null,
+            "after": "更新为庆祝FULL SENSE赢得PGC 2025",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Erangel - Hall of Fame",
+                "excerpt": "The Erangel Hall of Fame has been updated to celebrate FULL SENSE's PGC 2025 victory."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-040",
+            "category": "ui",
+            "entity": "World Map screen",
+            "field": "new tabs",
+            "before": null,
+            "after": "新增地图、任务和比赛记录标签页",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Gameplay - World Map",
+                "excerpt": "New Map, Missions, and Match Log tabs have been added to the World Map screen"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-041",
+            "category": "ui",
+            "entity": "World Map screen",
+            "field": "shortcuts (PC)",
+            "before": null,
+            "after": "地图: M, 任务: U, 比赛记录: Y",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Gameplay - World Map",
+                "excerpt": "(PC) Shortcuts Map: M Missions: U Match Log: Y"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-042",
+            "category": "ui",
+            "entity": "System Menu (ESC)",
+            "field": "removed items",
+            "before": null,
+            "after": "比赛记录和任务列表已移除",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Gameplay - World Map",
+                "excerpt": "The Match Log and Mission List have been removed from the System Menu accessed via the ESC key."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-043",
+            "category": "ui",
+            "entity": "key binding conflict resolution",
+            "field": "behavior when M/U/Y already assigned in same category",
+            "before": null,
+            "after": "如果M、U或Y已分配给同一按键设置类别中的其他功能，这些键将默认用于地图、任务和比赛记录快捷键，之前的绑定将自动取消并需要重新设置",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Gameplay - World Map",
+                "excerpt": "If M, U, or Y is already assigned to another function within the same key settings category, these keys will default to the Map, Missions, and Match Log shortcuts instead, and their previous bindings will be automatically unassigned and need to be set up again."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-044",
+            "category": "ui",
+            "entity": "key binding conflict resolution",
+            "field": "behavior when M/U/Y assigned in other categories",
+            "before": null,
+            "after": "如果M、U或Y也分配给其他类别中的功能，所有绑定将保持有效，按下该键将同时触发所有分配的功能",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Gameplay - World Map",
+                "excerpt": "If M, U, or Y is also assigned to functions in other categories, all of those bindings will remain active, and pressing the key will trigger every assigned function at once."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-045",
+            "category": "ui",
+            "entity": "Radio Message Radial",
+            "field": "display format",
+            "before": "之前仅显示文字",
+            "after": "现在显示为图标，并在中央同时显示对应的消息文字",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial - General Improvements",
+                "excerpt": "Radio messages, previously shown as text only, are now displayed as icons, with each icon's corresponding message text shown together in the center."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-046",
+            "category": "ui",
+            "entity": "Radio Message Radial",
+            "field": "usability and visibility",
+            "before": null,
+            "after": "已改进",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial - General Improvements",
+                "excerpt": "The usability and visibility of radio messages have been improved."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-047",
+            "category": "ui",
+            "entity": "Radio Message Radial",
+            "field": "page layout",
+            "before": null,
+            "after": "已重新组织",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial - General Improvements",
+                "excerpt": "The page layout of radio messages has been reorganized."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-048",
+            "category": "ui",
+            "entity": "Radio Message Radial",
+            "field": "open speed",
+            "before": null,
+            "after": "打开速度更快",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial - General Improvements",
+                "excerpt": "The Message Radial now opens more quickly."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-049",
+            "category": "ui",
+            "entity": "World Message Radial",
+            "field": "page layout",
+            "before": null,
+            "after": "第1页：战斗相关消息；第2页：拾取和战斗准备消息；第3页：表情；默认打开时显示第1页",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial: World",
+                "excerpt": "Page 1: Combat-related messages Page 2: Looting and combat prep messages Page 3: Emoji When the World Message Radial is opened, Page 1 is shown first by default."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-050",
+            "category": "ui",
+            "entity": "World Message Radial",
+            "field": "open speed",
+            "before": null,
+            "after": "打开速度更快",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial: World",
+                "excerpt": "The Message Radial now opens more quickly."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-051",
+            "category": "gameplay",
+            "entity": "Message Radial",
+            "field": "marker preview",
+            "before": null,
+            "after": "选择标记时可预览位置和外观",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial",
+                "excerpt": "When selecting a marker from the Message Radial, you can now preview its position and appearance before confirming."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-052",
+            "category": "gameplay",
+            "entity": "Message Radial (PC)",
+            "field": "open while aiming/shouldering",
+            "before": null,
+            "after": "可在瞄准或肩射时打开消息轮盘",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial",
+                "excerpt": "(PC) You can now open the Message Radial while aiming or shouldering your weapon."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-053",
+            "category": "gameplay",
+            "entity": "Message Radial (PC)",
+            "field": "actions while open",
+            "before": null,
+            "after": "可在消息轮盘打开时蹲下、趴下和侧身",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial",
+                "excerpt": "(PC) You can now crouch, go prone, and lean while the Message Radial is open."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-054",
+            "category": "gameplay",
+            "entity": "World Map Message Radial",
+            "field": "open method",
+            "before": null,
+            "after": "在世界地图上按住鼠标右键或按住滚轮可打开消息轮盘",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial: World Map",
+                "excerpt": "On the World Map, you can open the Message Radial by holding RMB or holding the Wheel."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-055",
+            "category": "gameplay",
+            "entity": "World Map waypoint placement",
+            "field": "Message Radial via Alt+RMB",
+            "before": null,
+            "after": "在世界地图上使用Alt+鼠标右键放置路径点时，按住最后的点击可打开消息轮盘",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial: World Map",
+                "excerpt": "While placing a waypoint with Alt + RMB on the World Map, hold the final click to open the Message Radial."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-056",
+            "category": "gameplay",
+            "entity": "Inventory Message Radial",
+            "field": "per-section radial",
+            "before": null,
+            "after": "背包的每个分区（武器、配件、服装/装备、物品、角色、投掷物、近战）现在拥有各自的消息轮盘",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial: Inventory",
+                "excerpt": "Each section of the inventory now opens its own Message Radial. Weapon, Attachment, Outfit/Gear, Item, Character, Throwable, and Melee sections"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-057",
+            "category": "gameplay",
+            "entity": "Emote Wheel",
+            "field": "renamed to Action Radial",
+            "before": "Emote Wheel",
+            "after": "Action Radial",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Action Radial",
+                "excerpt": "The Emote Wheel has been renamed the Action Radial, and you can now inspect your weapon and join group emotes through it."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-058",
+            "category": "gameplay",
+            "entity": "Action Radial",
+            "field": "Inspect Weapon slot",
+            "before": null,
+            "after": "Inspect Weapon锁定在动作轮盘的插槽1",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Action Radial",
+                "excerpt": "Inspect Weapon: locked to Slot 1 on the Action Radial"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-059",
+            "category": "gameplay",
+            "entity": "Action Radial",
+            "field": "Join Group Emote slot",
+            "before": null,
+            "after": "Join Group Emote锁定在动作轮盘的插槽5",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Action Radial",
+                "excerpt": "Join Group Emote: locked to Slot 5 on the Action Radial"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-060",
+            "category": "gameplay",
+            "entity": "Inspect Weapon key binding",
+            "field": "separate key binding removed",
+            "before": "有单独的按键绑定",
+            "after": "不再有单独的按键绑定",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Action Radial",
+                "excerpt": "With this change, Inspect Weapon no longer has its own separate key binding."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-061",
+            "category": "gameplay",
+            "entity": "regular marker",
+            "field": "radio message notification",
+            "before": null,
+            "after": "放置普通标记时通过无线电消息通知队友",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Marker Improvements",
+                "excerpt": "Placing a regular marker now notifies your teammates via a radio message."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-062",
+            "category": "gameplay",
+            "entity": "Item Marker",
+            "field": "separate from World Marker",
+            "before": null,
+            "after": "放置在物品上的标记被视为独立的物品标记，与世界标记独立出现和消失，当物品被移动到背包、后备箱或其他地方时自动清除",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Marker Improvements",
+                "excerpt": "Markers placed on items are now treated as separate Item Markers. Item Markers appear and disappear independently of World Markers, and are cleared automatically when the marked item is moved into the inventory, a trunk, or elsewhere."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-063",
+            "category": "gameplay",
+            "entity": "Del key",
+            "field": "removes both marker types",
+            "before": null,
+            "after": "按Del键同时移除普通标记和物品标记",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Marker Improvements",
+                "excerpt": "Pressing the Del key removes both regular markers and Item Markers."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-064",
+            "category": "gameplay",
+            "entity": "Enemy Spotted marker",
+            "field": "placement via World Message Radial",
+            "before": null,
+            "after": "现在也可以通过世界消息轮盘放置敌人标记",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Marker Improvements",
+                "excerpt": "Enemy Spotted markers can now be placed through the World Message Radial as well."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-065",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "availability",
+            "before": null,
+            "after": "回归街机模式",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "The much-loved Hot Drop Mode makes its return!"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-066",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "matchmaking",
+            "before": null,
+            "after": "基于MMR匹配",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Matchmaking is based on MMR (Matchmaking Rating)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-067",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "access path",
+            "before": null,
+            "after": "通过Play > Arcade > Hot Drop Mode进入",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Go to Play > Arcade > Hot Drop Mode to access the mode."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-068",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "player count PC",
+            "before": null,
+            "after": "PC: 最少24人，最多64人",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "PC: Min 24 / Max 64"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-069",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "player count Console",
+            "before": null,
+            "after": "主机: 最少12人，最多32人",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Console: Min 12 / Max 32"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-070",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "perspective",
+            "before": null,
+            "after": "TPP",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Perspective: TPP"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-071",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "maps",
+            "before": null,
+            "after": "Erangel, Miramar, Vikendi, Taego",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Maps: Erangel, Miramar, Vikendi, Taego"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-072",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "team mode",
+            "before": null,
+            "after": "Squad，允许1-3人小队",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Team Mode: Squad. Squads of 1–3 players are also allowed."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-073",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "safe zone",
+            "before": null,
+            "after": "非常小的安全区在地图固定区域形成，快速向中心收缩；离开安全区受到大量伤害，后期收缩更快",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Safe Zone: A very small safe zone forms over a set part of the map. Be aware that it closes in on the center quickly. Leaving the zone deals heavy damage, and the safe zone closes even faster in the later stages of the match."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-074",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "forced drop",
+            "before": null,
+            "after": "当飞机离开游戏区域时，未跳伞的玩家将被强制跳伞",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "When the plane exits the play area, anyone who hasn't jumped yet will be forced to drop."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-075",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "special zones disabled",
+            "before": null,
+            "after": "红区和暴风雪区不会出现",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Special zones such as the Red Zone and Blizzard Zone will not appear."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-076",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "vehicles and care packages disabled",
+            "before": null,
+            "after": "车辆、空投、船和火车不会生成",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Vehicles, Care Packages, boats, and trains will not spawn."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-077",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "service period PC",
+            "before": null,
+            "after": "PC: 2026/07/15 00:00 - 2026/07/29 07:00 (UTC)",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "PC 2026/07/15, 00:00 - 2026/07/29, 07:00"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-078",
+            "category": "mode",
+            "entity": "Hot Drop Mode",
+            "field": "service period Console",
+            "before": null,
+            "after": "主机: 2026/07/23 01:00 - 2026/08/06 07:00 (UTC)",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Arcade",
+                "excerpt": "Console 2026/07/23, 01:00 - 2026/08/06, 07:00"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-079",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "availability",
+            "before": null,
+            "after": "新增模式，可通过Play > Arcade > Solo Deathmatch进入，也可在自定义比赛中使用",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "Go to Play > Arcade > Solo Deathmatch to play the mode. It's also available in Custom Match."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-080",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "player count",
+            "before": null,
+            "after": "PC/主机: 最少10人，最多14人",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "PC/Console Min 10 / Max 14"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-081",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "perspective",
+            "before": null,
+            "after": "FPP",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "Perspective: FPP"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-082",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "maps",
+            "before": null,
+            "after": "Erangel - School / Sanhok - Camp Charlie / Taego - Palace",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "Maps: Erangel - School / Sanhok - Camp Charlie / Taego - Palace"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-083",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "scoring",
+            "before": null,
+            "after": "击杀得2分，3连杀起每击杀得3分，每100伤害得1分",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "Per kill: 2 points. From a 3-kill streak onward, per kill: 3 points. Per 100 damage: 1 point."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-084",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "round duration and win condition",
+            "before": null,
+            "after": "每局10分钟，先得100分者获胜，时间结束时得分最高者获胜",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "Each round runs for 10 minutes. The first player to hit 100 points wins, or if no one does until time expires, the highest scorer takes the round."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-085",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "care package trigger",
+            "before": null,
+            "after": "当任意玩家达到20、40、60、80分时，会掉落一个空投",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "A Care Package drops the first time any player reaches 20, 40, 60, or 80 points."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-086",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "respawn mechanic",
+            "before": null,
+            "after": "死亡后在随机位置复活，短暂无敌",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "When you die, you respawn at a random spot with brief invincibility."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-087",
+            "category": "mode",
+            "entity": "Solo Deathmatch",
+            "field": "health regeneration",
+            "before": null,
+            "after": "击杀敌人可填充加速条；5秒未受伤害后，生命值开始恢复，消耗加速条",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "New Mode: Solo Deathmatch",
+                "excerpt": "Eliminating enemies fills your boost gauge. After not taking damage for 5 seconds, your health will regenerate, depleting your boost gauge."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-088",
+            "category": "gameplay",
+            "entity": "matchmaking",
+            "field": "in-progress match placement",
+            "before": null,
+            "after": "玩家可能被放入进行中的比赛，但不会放入接近结束的比赛",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 5/6",
+                "excerpt": "You may be placed into in-progress matches, but won't be placed into matches which are nearing completion."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-089",
+            "category": "ui",
+            "entity": "spawn kit",
+            "field": "selection method",
+            "before": null,
+            "after": "按M键可更改出生套件或查看排行榜",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 5/6",
+                "excerpt": "Press M to change your Spawn Kit or check the leaderboard."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-090",
+            "category": "gameplay",
+            "entity": "spawn kit",
+            "field": "definition",
+            "before": null,
+            "after": "出生套件是一种可选择的配置，在重生或下一轮开始时应用",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 5/6",
+                "excerpt": "A Spawn Kit is a selectable loadout. The Spawn Kit you choose is applied when you respawn or at the start of the next round."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-091",
+            "category": "service",
+            "entity": "PC service period",
+            "field": "start time",
+            "before": null,
+            "after": "2026-07-29 07:00 UTC",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Service Period (UTC)",
+                "excerpt": "PC 2026/07/29, 07:00 - 2026/08/11, 23:59"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-092",
+            "category": "service",
+            "entity": "PC service period",
+            "field": "end time",
+            "before": null,
+            "after": "2026-08-11 23:59 UTC",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Service Period (UTC)",
+                "excerpt": "PC 2026/07/29, 07:00 - 2026/08/11, 23:59"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-093",
+            "category": "service",
+            "entity": "Console service period",
+            "field": "start time",
+            "before": null,
+            "after": "2026-08-06 07:00 UTC",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Service Period (UTC)",
+                "excerpt": "Console 2026/08/06, 07:00 - 2026/08/19, 00:59"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-094",
+            "category": "service",
+            "entity": "Console service period",
+            "field": "end time",
+            "before": null,
+            "after": "2026-08-19 00:59 UTC",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Service Period (UTC)",
+                "excerpt": "Console 2026/08/06, 07:00 - 2026/08/19, 00:59"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-095",
+            "category": "service",
+            "entity": "Ranked EU Squad(TPP) operating hours",
+            "field": "hours",
+            "before": null,
+            "after": "13:00 ~ 24:00 UTC",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Ranked",
+                "excerpt": "EU Squad(TPP) : 13:00 ~ 24:00"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-096",
+            "category": "ui",
+            "entity": "Career screen",
+            "field": "secondary password button",
+            "before": "存在",
+            "after": "已移除",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Misc",
+                "excerpt": "The secondary password button at the bottom of the Career screen has been removed; you can now set or reset it by using the icon in the top-right corner of the lobby."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-097",
+            "category": "ui",
+            "entity": "secondary password",
+            "field": "setting method",
+            "before": "通过Career屏幕底部的按钮",
+            "after": "通过大厅右上角的图标设置或重置",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Misc",
+                "excerpt": "you can now set or reset it by using the icon in the top-right corner of the lobby."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-098",
+            "category": "ui",
+            "entity": "in-game images",
+            "field": "change",
+            "before": null,
+            "after": "部分游戏内图像（如标题画面和维护画面）已更改",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Misc",
+                "excerpt": "Some in-game images, such as the title screen and maintenance screen, have been changed."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-099",
+            "category": "graphics",
+            "entity": "lobby",
+            "field": "graphics quality",
+            "before": "根据游戏内图形设置变化",
+            "after": "始终显示高质量图形，不受游戏内图形设置影响",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Misc",
+                "excerpt": "The lobby now always displays high-quality graphics regardless of your in-game graphics settings, while in-game graphics can still be adjusted directly in the Settings menu as before."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-100",
+            "category": "performance",
+            "entity": "Sanhok map",
+            "field": "frame drop optimization",
+            "before": null,
+            "after": "已优化以减少帧率下降",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Misc",
+                "excerpt": "Optimized the Sanhok map to reduce frame drops."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-101",
+            "category": "performance",
+            "entity": "combat",
+            "field": "smoothness",
+            "before": null,
+            "after": "改进战斗流畅度，减少卡顿",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Misc",
+                "excerpt": "Improved combat to run more smoothly without stuttering."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-102",
+            "category": "content",
+            "entity": "Contender: Glasya",
+            "field": "availability",
+            "before": null,
+            "after": "新竞争者Glasya加入游戏",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Contender: Glasya",
+                "excerpt": "A new Contender, Glasya, arrives in PUBG: BATTLEGROUNDS!"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-103",
+            "category": "gameplay",
+            "entity": "Contender: Glasya",
+            "field": "exclusive execution move",
+            "before": null,
+            "after": "达到等级2后，装备撬棍并佩戴专属近战武器皮肤（Final Verdict Hammer或Final Verdict Hammer (Gold)）时，可触发专属处决动作",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Exclusive Execution Move",
+                "excerpt": "After reaching Glasya Level 2, equipping a Crowbar while wearing an exclusive melee weapon skin (Final Verdict Hammer or Final Verdict Hammer (Gold)) applies a unique effect to the weapon and lets you trigger Glasya's own special Execution Move on knocked-out enemies."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-104",
+            "category": "content",
+            "entity": "Hunter's Chest",
+            "field": "item sets",
+            "before": null,
+            "after": "新增物品套装：Punk Bunny’s Hoppy Chuseok",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Workshop",
+                "excerpt": "New item sets have been added to the Hunter's Chest and Archivist's Chest. Punk Bunny’s Hoppy Chuseok"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-105",
+            "category": "content",
+            "entity": "Archivist's Chest",
+            "field": "item sets",
+            "before": null,
+            "after": "新增物品套装：Survivor Pass: Donut Debacle",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Workshop",
+                "excerpt": "New item sets have been added to the Hunter's Chest and Archivist's Chest. Survivor Pass: Donut Debacle"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-106",
+            "category": "content",
+            "entity": "Survivor Pass",
+            "field": "new pass",
+            "before": null,
+            "after": "新生存通行证：Just Married 现已可用",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Survivor Pass",
+                "excerpt": "A new Survivor Pass: Just Married is now available!"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-107",
+            "category": "bugfix",
+            "entity": "gameplay",
+            "field": "animation issue",
+            "before": null,
+            "after": "修复了游戏过程中偶尔显示错误动画的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > Gameplay",
+                "excerpt": "Fixed an issue where incorrect animations were occasionally displayed during gameplay."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-108",
+            "category": "bugfix",
+            "entity": "gameplay",
+            "field": "kill message issue",
+            "before": null,
+            "after": "修复了玩家被蓝圈击倒并击杀时显示错误信息“You were killed by you”的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > Gameplay",
+                "excerpt": "Fixed an issue where the incorrect message \"You were killed by you\" was displayed when a player knocked out and killed by the Blue Zone."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-109",
+            "category": "bugfix",
+            "entity": "Pony Coupe",
+            "field": "seat change pose issue",
+            "before": null,
+            "after": "修复了在Pony Coupe中开火时换座偶尔导致角色姿势异常的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > Gameplay",
+                "excerpt": "Fixed an issue where changing seats mid-fire in the Pony Coupe would sometimes leave the character in a broken pose."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-110",
+            "category": "bugfix",
+            "entity": "console audio",
+            "field": "sound settings issue",
+            "before": null,
+            "after": "（主机）修复了音频未按配置声音设置播放的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > Gameplay",
+                "excerpt": "(Console) Fixed an issue where audio did not play according to the configured sound settings."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-111",
+            "category": "bugfix",
+            "entity": "Taego map",
+            "field": "general issues",
+            "before": null,
+            "after": "修复了Taego的碰撞、纹理、性能及其他一些常规问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > World",
+                "excerpt": "Fixed collision, texture, performance, and some other general Taego issues."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-112",
+            "category": "bugfix",
+            "entity": "Contender: Eve's weapon",
+            "field": "inventory display issue",
+            "before": null,
+            "after": "修复了竞争者Eve的武器在库存中略微超出指定区域的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > UX/UI",
+                "excerpt": "Fixed an issue where Contender: Eve's weapon extended slightly beyond its designated area in the inventory."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-113",
+            "category": "bugfix",
+            "entity": "emote/spray checkmark",
+            "field": "disappearance after restart",
+            "before": null,
+            "after": "修复了重启大厅后已装备表情或喷漆上的勾选标记消失的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > UX/UI",
+                "excerpt": "Fixed an issue where the checkmark on an equipped emote or spray disappeared after restarting the lobby."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-114",
+            "category": "bugfix",
+            "entity": "pop-up warning icon",
+            "field": "incorrect display",
+            "before": null,
+            "after": "修复了在训练场或普通比赛中退出比赛时弹出窗口中出现警告图标的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > UX/UI",
+                "excerpt": "Fixed an issue where a warning icon appeared in the pop-up when leaving a match in the Training Ground or Normal Match."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-115",
+            "category": "bugfix",
+            "entity": "Nautical Nomad Set icon",
+            "field": "incorrect image",
+            "before": null,
+            "after": "修复了Nautical Nomad Set图标图像错误的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > Items & Skins",
+                "excerpt": "Fixed an issue where the Nautical Nomad Set icon image was incorrect."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-116",
+            "category": "bugfix",
+            "entity": "female character with B.Duck Top and Combo Chaos Shorts",
+            "field": "clipping issue",
+            "before": null,
+            "after": "修复了女性角色穿着B.Duck Top和Combo Chaos Shorts时出现的裁剪问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > Items & Skins",
+                "excerpt": "Fixed a clipping issue that occurred when the female character wore the B.Duck Top with the Combo Chaos Shorts."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-117",
+            "category": "bugfix",
+            "entity": "female character with PNC 2023 Striker Jacket and Lamborghini Legends Gloves",
+            "field": "transparency issue",
+            "before": null,
+            "after": "修复了女性角色穿着PNC 2023 Striker Jacket和Lamborghini Legends Gloves时，投掷物投掷前左手腕部分变透明的问题",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Bug Fixes > Items & Skins",
+                "excerpt": "Fixed an issue where part of the left wrist turned transparent before throwing a throwable while the female character wore the PNC 2023 Striker Jacket with the Lamborghini Legends Gloves."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-118",
+            "category": "bug_fix",
+            "entity": "Edge Runner Jacket and Edge Runner Mask",
+            "field": "arrow effect",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Fixed an issue where the arrow effect did not work correctly when wearing the Edge Runner Jacket and Edge Runner Mask."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-119",
+            "category": "bug_fix",
+            "entity": "female character with NieR:Automata - 9S's Hairstyle wearing a hat",
+            "field": "hair display",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Fixed an issue where part of the hair appeared empty when the female character wore a hat while using NieR:Automata - 9S's Hairstyle."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-120",
+            "category": "bug_fix",
+            "entity": "Night Stalker Shorts with PML 2019 Phase 2 Jacket",
+            "field": "clipping",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Fixed a clipping issue that occurred when wearing the Night Stalker Shorts with the PML 2019 Phase 2 Jacket."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-121",
+            "category": "bug_fix",
+            "entity": "Digital Darling Beanie with ponytail hairstyle",
+            "field": "hair display",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Fixed an issue where part of the hair did not display when wearing the Digital Darling Beanie while using the ponytail hairstyle."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-122",
+            "category": "bug_fix",
+            "entity": "beanie-type hat with Hairstyle 64",
+            "field": "clipping",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Fixed a clipping issue that occurred when wearing a beanie-type hat while using Hairstyle 64."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-123",
+            "category": "bug_fix",
+            "entity": "special vehicle skins in UGC: Racing Mode",
+            "field": "application",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Fixed an issue where special vehicle skins did not apply correctly in UGC: Racing Mode."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-124",
+            "category": "improvement",
+            "entity": "No Signal - M416",
+            "field": "visual effects on low graphics",
+            "before": null,
+            "after": "improved",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Improved the visual effects of the following weapons to appear more clearly even on low graphics settings. No Signal - M416"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-125",
+            "category": "improvement",
+            "entity": "Cosmic Caliber - Kar98k",
+            "field": "visual effects on low graphics",
+            "before": null,
+            "after": "improved",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Improved the visual effects of the following weapons to appear more clearly even on low graphics settings. Cosmic Caliber - Kar98k"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-126",
+            "category": "improvement",
+            "entity": "Time Keeper - M416",
+            "field": "visual effects on low graphics",
+            "before": null,
+            "after": "improved",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Improved the visual effects of the following weapons to appear more clearly even on low graphics settings. Time Keeper - M416"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-127",
+            "category": "improvement",
+            "entity": "Obscura - Mk12",
+            "field": "visual effects on low graphics",
+            "before": null,
+            "after": "improved",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS · 分段 6/6",
+                "excerpt": "Improved the visual effects of the following weapons to appear more clearly even on low graphics settings. Obscura - Mk12"
+              }
+            ],
+            "display_group": "main"
+          }
+        ],
+        "official_intents": []
+      },
+      "analysis": {
+        "executive_summary_zh": "本次更新（42.2）重点重做了新手训练系统，新增分步式基础训练（17章）和14天新手任务，并引入NPC语音指导与评分奖励机制，显著降低了新玩家上手门槛。同时，主机端新增图形模式选项（分辨率/帧率优先）、优化加载速度和战斗流畅度，并调整了泰戈与荣都地图区域及武器池。消息轮盘、标记系统、动作轮盘等UI交互全面改进，街机模式新增热区模式和单人死斗模式。这些改动强化了新手引导、性能优化和UI易用性，与CF经典爆破模式追求低理解门槛和清晰反馈的设计方向高度契合。",
+        "items": [
+          {
+            "id": "A-001",
+            "title_zh": "新手训练重做可借鉴以降低学习成本",
+            "conclusion_zh": "PUBG新增17章分步式基础训练，含NPC语音指导、评分和奖励机制，且对所有玩家开放。CF经典爆破模式可参考此设计，通过分阶段教学（如基础移动、枪械操作、下包拆包规则）配合NPC引导和奖励，降低新玩家理解成本，同时保留老玩家挑战空间（如S+评分）。",
+            "fact_ids": [
+              "F-001",
+              "F-003",
+              "F-004",
+              "F-006",
+              "F-007",
+              "F-008",
+              "F-009"
+            ],
+            "confidence": "high",
+            "transferability": "transferable",
+            "rationale_zh": "CF经典爆破模式同样需要低学习门槛，分步式训练和NPC引导可直接适配，评分奖励机制可激励重复练习。"
+          },
+          {
+            "id": "A-002",
+            "title_zh": "主机图形模式选项提升性能可感知性",
+            "conclusion_zh": "PUBG为主机新增分辨率优先（60 FPS）和帧率优先（120 FPS）模式，让玩家根据显示设备自主选择。CF若登陆主机或PC端，可提供类似选项，平衡画质与帧率，尤其对竞技玩家而言帧率优先模式能提升操作响应感。",
+            "fact_ids": [
+              "F-016",
+              "F-017",
+              "F-018",
+              "F-019"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破模式强调枪法反馈和操作流畅性，帧率优先模式可提升竞技体验，但需评估性能开销和平台支持。"
+          },
+          {
+            "id": "A-003",
+            "title_zh": "地图与武器池调整优化竞技平衡",
+            "conclusion_zh": "PUBG对泰戈和荣都地图进行区域结构调整、武器池增减（如泰戈加入Vector、ACE32等，移除K2、VSS），并调整秘密房间物品刷新。CF可借鉴此思路，定期调整爆破地图的掩体布局和武器可用性，以维持攻防平衡和新鲜感。",
+            "fact_ids": [
+              "F-030",
+              "F-031",
+              "F-032",
+              "F-033",
+              "F-034",
+              "F-035",
+              "F-036",
+              "F-037",
+              "F-038"
+            ],
+            "confidence": "high",
+            "transferability": "transferable",
+            "rationale_zh": "CF经典爆破模式依赖地图和武器平衡，类似调整可直接应用于维持竞技公平性和策略多样性。"
+          },
+          {
+            "id": "A-004",
+            "title_zh": "UI交互改进提升团队沟通效率",
+            "conclusion_zh": "PUBG全面改进消息轮盘（图标化、多页面）、标记系统（物品标记独立、敌人标记新入口）和动作轮盘（整合检视武器和组队表情）。CF可参考此设计，优化快捷消息和标记系统，使团队沟通更直观高效，尤其适合爆破模式中的战术交流。",
+            "fact_ids": [
+              "F-045",
+              "F-049",
+              "F-051",
+              "F-056",
+              "F-057",
+              "F-061",
+              "F-062",
+              "F-064"
+            ],
+            "confidence": "high",
+            "transferability": "transferable",
+            "rationale_zh": "CF经典爆破模式中团队沟通至关重要，改进后的UI交互可直接提升玩家协作效率，降低沟通成本。"
+          },
+          {
+            "id": "A-005",
+            "title_zh": "街机模式新增热区与单人死斗丰富玩法",
+            "conclusion_zh": "PUBG街机模式回归热区模式（小安全区、快速战斗）并新增单人死斗模式（10分钟、100分制、空投机制）。CF可考虑在经典爆破外增加类似快节奏娱乐模式，如小型团队死斗或限时爆破，吸引不同偏好玩家。",
+            "fact_ids": [
+              "F-065",
+              "F-066",
+              "F-067",
+              "F-068",
+              "F-069",
+              "F-070",
+              "F-071",
+              "F-072",
+              "F-073",
+              "F-074",
+              "F-075",
+              "F-076",
+              "F-077",
+              "F-078",
+              "F-079",
+              "F-080",
+              "F-081",
+              "F-082",
+              "F-083",
+              "F-084",
+              "F-085",
+              "F-086",
+              "F-087"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破模式为核心，但可借鉴热区模式和单人死斗的快节奏设计，作为休闲或练习模式，需注意与核心玩法的资源分配。"
+          }
+        ],
+        "trend_summary_zh": "本次更新（42.2）显示PUBG在多个维度上持续优化：新手引导系统化、性能与图形选项增强、地图与武器平衡调整、UI交互统一改进、以及娱乐模式扩展。整体方向是降低新玩家门槛、提升竞技体验和长线运营活力。",
+        "trend_signals": [
+          {
+            "dimension": "onboarding_experience",
+            "label_zh": "上手体验",
+            "direction": "strengthening",
+            "summary_zh": "通过分步式基础训练（17章）和14天新手任务，显著降低新玩家学习曲线，NPC语音指导和评分奖励机制提升引导效果。",
+            "fact_ids": [
+              "F-001",
+              "F-003",
+              "F-004",
+              "F-006",
+              "F-007",
+              "F-008",
+              "F-009",
+              "F-010",
+              "F-011"
+            ],
+            "update_count": 1
+          },
+          {
+            "dimension": "competitive_balance",
+            "label_zh": "竞技平衡",
+            "direction": "strengthening",
+            "summary_zh": "调整泰戈和荣都地图区域结构、武器池（加入/移除特定武器）及秘密房间物品刷新，旨在优化地图竞技性和武器多样性。",
+            "fact_ids": [
+              "F-030",
+              "F-031",
+              "F-032",
+              "F-033",
+              "F-034",
+              "F-035",
+              "F-036",
+              "F-037",
+              "F-038"
+            ],
+            "update_count": 1
+          },
+          {
+            "dimension": "stability",
+            "label_zh": "稳定性",
+            "direction": "strengthening",
+            "summary_zh": "优化萨诺地图帧率下降、改进战斗流畅度减少卡顿，并提升大厅画质稳定性，增强整体性能表现。",
+            "fact_ids": [
+              "F-099",
+              "F-100",
+              "F-101"
+            ],
+            "update_count": 1
+          },
+          {
+            "dimension": "ui_ux",
+            "label_zh": "UI/UX",
+            "direction": "strengthening",
+            "summary_zh": "消息轮盘图标化、标记系统改进（物品标记独立、敌人标记新入口）、动作轮盘整合检视武器和组队表情，提升沟通效率和操作直观性。",
+            "fact_ids": [
+              "F-045",
+              "F-049",
+              "F-051",
+              "F-056",
+              "F-057",
+              "F-061",
+              "F-062",
+              "F-064"
+            ],
+            "update_count": 1
+          },
+          {
+            "dimension": "long_term_operation",
+            "label_zh": "长线运营",
+            "direction": "strengthening",
+            "summary_zh": "新增竞争者Glasya及其专属处决动作、猎人宝箱和档案员宝箱新物品、生存通行证：新婚快乐，持续提供新内容和付费点。",
+            "fact_ids": [
+              "F-102",
+              "F-103",
+              "F-106"
+            ],
+            "update_count": 1
+          }
+        ]
+      },
+      "review": {
+        "status": "pass",
+        "summary_zh": "审核通过。所有事实均有官方来源支持，分析结论基于事实且未混淆事实/意图/推断，趋势信号由跨版本事实支撑。未发现阻断性问题。",
+        "issues": []
+      },
+      "trace": [
+        {
+          "stage": "extractor",
+          "action": "initial_extract",
+          "round": 0,
+          "summary_zh": "完成事实与官方意图抽取",
+          "recorded_at": "2026-07-30T07:44:08.738773Z"
+        },
+        {
+          "stage": "analyst",
+          "action": "initial_analysis",
+          "round": 0,
+          "summary_zh": "完成项目适配分析",
+          "recorded_at": "2026-07-30T07:44:23.624909Z"
+        },
+        {
+          "stage": "reviewer",
+          "action": "review",
+          "round": 0,
+          "summary_zh": "审核通过。所有事实均有官方来源支持，分析结论基于事实且未混淆事实/意图/推断，趋势信号由跨版本事实支撑。未发现阻断性问题。",
+          "recorded_at": "2026-07-30T07:44:25.819416Z"
+        }
+      ]
+    }
+  }
+}

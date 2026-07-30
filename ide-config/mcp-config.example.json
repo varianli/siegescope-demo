@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "siegescope": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\Users\\varianli\\Documents\\Codex\\2026-07-29\\new-chat-2\\outputs\\siegescope-agent\\run_mcp.ps1"
+      ]
+    }
+  }
+}

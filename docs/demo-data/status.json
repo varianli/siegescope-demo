@@ -1,0 +1,36 @@
+{
+  "data": {
+    "server_time": "2026-07-30T09:27:56.741397+00:00",
+    "refresh_interval_seconds": 300,
+    "job": {
+      "status": "idle",
+      "stage": "idle",
+      "message_zh": "共享 Demo 已加载，可查看已审核结果",
+      "source_set_id": null,
+      "source_completed": 0,
+      "source_total": 0,
+      "model_calls_used": 0,
+      "run_id": null
+    },
+    "jobs": {},
+    "latest": {
+      "run_id": "ron_recent5_20260730_20260730T090354987105Z",
+      "generated_at": "2026-07-30T09:03:54.991104Z",
+      "case_id": "ron_recent5_20260730",
+      "status": "passed",
+      "model": "deepseek-v4-flash",
+      "model_calls": 25,
+      "facts": 611,
+      "main_facts": 67,
+      "official_intents": 0,
+      "analyses": 5,
+      "revisions": 0,
+      "profile_id": "cf-reference",
+      "profile_version": "0.1",
+      "report_available": true,
+      "source_set_id": "ready-or-not-recent-5",
+      "game_id": "ready-or-not",
+      "trend_available": true
+    }
+  }
+}

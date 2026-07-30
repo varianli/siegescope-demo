@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "siegescope-agent"
+version = "0.2.0"
+description = "A local multi-agent workflow for evidence-backed shooter competitor updates."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "beautifulsoup4>=4.12,<5",
+  "httpx[socks]>=0.28,<1",
+  "mcp>=1.29,<2",
+  "openai-agents>=0.19,<0.20",
+  "pydantic>=2.13,<3",
+  "starlette>=1.3,<2",
+  "uvicorn>=0.52,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "bandit>=1.8,<2",
+  "pip-audit>=2.9,<3",
+  "pytest>=9.0,<10",
+  "pytest-cov>=7.0,<8",
+  "ruff>=0.15,<1",
+]
+
+[project.scripts]
+siegescope = "siegescope.cli:main"
+siegescope-export-demo = "siegescope.demo_export:main"
+siegescope-mcp = "siegescope.mcp_server:main"
+siegescope-web = "siegescope.webapp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/siegescope"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["siegescope"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]

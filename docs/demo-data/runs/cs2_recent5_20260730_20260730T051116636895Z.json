@@ -1,0 +1,1114 @@
+{
+  "data": {
+    "run_id": "cs2_recent5_20260730_20260730T051116636895Z",
+    "generated_at": "2026-07-30T05:11:16.638895+00:00",
+    "model": "deepseek-v4-flash",
+    "model_calls": 3,
+    "source_set_id": "counter-strike-recent-5",
+    "game_id": "counter-strike",
+    "source_metadata": [
+      {
+        "source_id": "cs2_recent5_official_updates",
+        "role": "patch_fact",
+        "title": "Counter-Strike 2 · Recent 5 Official Updates",
+        "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=730&count=30&maxlength=0&format=json",
+        "retrieved_at": "2026-07-30T05:10:18.662553+00:00"
+      }
+    ],
+    "project_profile": {
+      "project_id": "cf-reference",
+      "version": "0.1",
+      "name": "CF 经典爆破模式（虚拟画像）",
+      "summary_zh": "用于面试原型的可编辑参照画像：强调快节奏回合制爆破、清晰枪法反馈、低理解门槛和团队攻防。它不代表任何真实内部项目资料。",
+      "core_rules": [
+        "以经典爆破为主要参照场景",
+        "回合制攻防与经济/装备选择共同塑造局内节奏",
+        "击杀、下包、拆包和时间压力形成主要胜负路径"
+      ],
+      "design_priorities": [
+        "枪法反馈直接且易读",
+        "规则学习成本可控",
+        "攻防节奏清晰",
+        "改动需要兼顾普通玩家可感知性和竞技空间"
+      ],
+      "constraints": [
+        "当前仅为虚拟画像，之后由用户替换",
+        "不假设拥有彩六式干员技能系统",
+        "不得把竞品官方意图直接当成自身项目结论",
+        "画像修改必须由用户显式发布新版本"
+      ]
+    },
+    "workflow": {
+      "case_id": "cs2_recent5_20260730",
+      "status": "passed",
+      "revision_rounds": 0,
+      "extraction": {
+        "summary_zh": "CS2 2026年7月8日至29日更新：新C4爆炸机制重做、地图池变更、新收藏品、社区地图轮换等",
+        "facts": [
+          {
+            "id": "F-001",
+            "category": "gameplay",
+            "entity": "C4爆炸伤害",
+            "field": "地图范围最小伤害",
+            "before": "1点",
+            "after": "移除",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-09 · Counter-Strike 2 Update",
+                "excerpt": "Removed map-wide minimum one point of damage from new C4 explosions."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-002",
+            "category": "gameplay",
+            "entity": "C4爆炸伤害",
+            "field": "边界计算错误修复",
+            "before": null,
+            "after": "修复了在与其他地图区域边界附近新C4伤害计算错误的问题",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-09 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a case where new C4 damage was calculated incorrectly near boundaries to other map areas."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-003",
+            "category": "gameplay",
+            "entity": "C4爆炸",
+            "field": "对掉落武器的冲击力",
+            "before": null,
+            "after": "新C4爆炸对掉落武器施加更大冲击力",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-09 · Counter-Strike 2 Update",
+                "excerpt": "New C4 explosions now apply more force to dropped weapons."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-004",
+            "category": "gameplay",
+            "entity": "C4爆炸伤害",
+            "field": "伤害应用方式",
+            "before": "瞬间应用",
+            "after": "爆炸冲击波伤害从爆炸中心快速扩展",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Explosion shockwave damage now rapidly expands from the center of the explosion instead of being applied instantly."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-005",
+            "category": "gameplay",
+            "entity": "C4爆炸伤害",
+            "field": "伤害计算方式",
+            "before": null,
+            "after": "根据预计算模拟值应用，并编译到地图中",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Damage is now applied according to precomputed simulation values, baked into the compiled map."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-006",
+            "category": "gameplay",
+            "entity": "C4爆炸伤害",
+            "field": "有效范围和程度重新设计",
+            "before": null,
+            "after": "在所有官方拆弹模式地图上重新设计了C4爆炸伤害的有效范围和程度",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Re-designed effective range and extent of C4 explosion damage on all official defusal-mode maps."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-007",
+            "category": "gameplay",
+            "entity": "炸弹伤害预览",
+            "field": "显示时机",
+            "before": null,
+            "after": "当炸弹变得可听见时显示炸弹伤害健康预览",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-20 · Counter-Strike 2 Update",
+                "excerpt": "The bomb damage health preview is now revealed when the bomb becomes audible."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-008",
+            "category": "gameplay",
+            "entity": "炸弹爆炸",
+            "field": "与烟雾弹和燃烧弹的交互",
+            "before": null,
+            "after": "炸弹爆炸现在与烟雾弹云和燃烧弹/燃烧弹火焰交互",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-20 · Counter-Strike 2 Update",
+                "excerpt": "The bomb explosion now interacts with smoke grenade clouds and molotov/incendiary fire."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-009",
+            "category": "map_pool",
+            "entity": "Active Duty地图池",
+            "field": "添加地图",
+            "before": null,
+            "after": "Cache",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added Cache to the Active Duty Map Pool"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-010",
+            "category": "map_pool",
+            "entity": "Active Duty地图池",
+            "field": "移除地图",
+            "before": null,
+            "after": "Overpass",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Removed Overpass from the Active Duty Map Pool"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-011",
+            "category": "season",
+            "entity": "Premier赛季",
+            "field": "赛季号",
+            "before": null,
+            "after": "第五赛季开始",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Premier Season Five has begun"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-012",
+            "category": "economy",
+            "entity": "武器收藏品",
+            "field": "添加收藏品",
+            "before": null,
+            "after": "Spy Tech 和 Arabesque",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added two new weapon collections based on the recent Call to Arms community announcement: Spy Tech + Arabesque"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-013",
+            "category": "economy",
+            "entity": "贴纸收藏品",
+            "field": "添加收藏品",
+            "before": null,
+            "after": "Fruits & Vegetables 和 Auto Racing",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added two new sticker collections based on the recent Call to Arms community announcement: Fruits & Vegetables + Auto Racing"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-014",
+            "category": "economy",
+            "entity": "武器收藏品",
+            "field": "移除收藏品",
+            "before": null,
+            "after": "Train 2025 和 Sport & Field 不再可用",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Train 2025 and Sport & Field weapon collections are no longer available in the Armory"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-015",
+            "category": "economy",
+            "entity": "贴纸收藏品",
+            "field": "移除收藏品",
+            "before": null,
+            "after": "Sugarface 2 和 Elemental Craft 不再可用",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Sugarface 2 and Elemental Craft sticker collections are no longer available in the Armory"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-016",
+            "category": "economy",
+            "entity": "Ranked Series贴纸",
+            "field": "可用性",
+            "before": null,
+            "after": "可购买",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "The Ranked Series stickers are now available for purchase."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-017",
+            "category": "economy",
+            "entity": "科隆2026商店物品",
+            "field": "购买截止日期",
+            "before": null,
+            "after": "2026年9月29日",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Items in the Cologne 2026 Shop will be available for purchase until September 29th."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-018",
+            "category": "bugfix",
+            "entity": "脚本加载",
+            "field": "工具模式脚本加载失败",
+            "before": null,
+            "after": "修复了在工具模式下脚本直到手动重新编译才加载的bug",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a bug where scripts would fail to load in tools mode until a manual recompile."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-019",
+            "category": "bugfix",
+            "entity": "收藏目录XP",
+            "field": "无法领取The Dead Hand Collection的XP",
+            "before": null,
+            "after": "修复了阻止某些用户领取The Dead Hand Collection收藏目录XP的bug",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a bug which prevented some users from claiming Collection Catalog XP for The Dead Hand Collection."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-020",
+            "category": "bugfix",
+            "entity": "VACnet",
+            "field": "恶意玩家逃避处理",
+            "before": null,
+            "after": "修复了允许恶意玩家避免被VACnet处理的bug",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a bug that allowed malicious players to avoid being processed by VACnet."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-021",
+            "category": "map_update",
+            "entity": "Boulder地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Boulder Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-022",
+            "category": "map_update",
+            "entity": "Fachwerk地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fachwerk Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-023",
+            "category": "map_update",
+            "entity": "Shelter地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Shelter Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-024",
+            "category": "map_update",
+            "entity": "Fachwerk地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-20 · Counter-Strike 2 Update",
+                "excerpt": "Fachwerk Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-025",
+            "category": "map_update",
+            "entity": "Boulder地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-20 · Counter-Strike 2 Update",
+                "excerpt": "Boulder Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-026",
+            "category": "map_update",
+            "entity": "Debris地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-20 · Counter-Strike 2 Update",
+                "excerpt": "Debris Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-027",
+            "category": "ui",
+            "entity": "Steam China游戏菜单",
+            "field": "添加Workshop地图部分",
+            "before": null,
+            "after": "为Steam China的Counter-Strike在Play菜单中添加了Workshop地图部分",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-20 · Counter-Strike 2 Update",
+                "excerpt": "Added Workshop maps section to Play menu for Counter-Strike in Steam China."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-028",
+            "category": "ui",
+            "entity": "Steam China游戏菜单",
+            "field": "添加社区服务器快捷方式",
+            "before": null,
+            "after": "为Steam China的Counter-Strike在Play菜单中添加了社区服务器列表的快捷方式",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-20 · Counter-Strike 2 Update",
+                "excerpt": "Added a shortcut to Community Servers list to Play menu for Counter-Strike in Steam China."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-029",
+            "category": "map_update",
+            "entity": "Fachwerk地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-15 · Counter-Strike 2 Update",
+                "excerpt": "Fachwerk Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-030",
+            "category": "map_update",
+            "entity": "Boulder地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-15 · Counter-Strike 2 Update",
+                "excerpt": "Boulder Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-031",
+            "category": "map_update",
+            "entity": "Shelter地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-15 · Counter-Strike 2 Update",
+                "excerpt": "Shelter Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-032",
+            "category": "map_update",
+            "entity": "El Dorado地图",
+            "field": "版本更新",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-15 · Counter-Strike 2 Update",
+                "excerpt": "El Dorado Updated to the latest version from the Community Workshop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-033",
+            "category": "stability",
+            "entity": "游戏稳定性",
+            "field": "稳定性与安全修复",
+            "before": null,
+            "after": "各种稳定性与安全修复",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-15 · Counter-Strike 2 Update",
+                "excerpt": "Various stability and security fixes."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-034",
+            "category": "ui",
+            "entity": "Sniper Ahead贴纸",
+            "field": "刮擦可见性调整",
+            "before": null,
+            "after": "调整了Sniper Ahead贴纸刮擦时的可见性",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-09 · Counter-Strike 2 Update",
+                "excerpt": "Adjusted the \"Sniper Ahead\" sticker visibility when scraped."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-035",
+            "category": "bugfix",
+            "entity": "赛季奖牌",
+            "field": "金色色调缺失",
+            "before": null,
+            "after": "修复了赛季奖牌在其中一个条上缺失金色色调的问题",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-09 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a case where season medals were missing their gold tint on one of the bars."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-036",
+            "category": "bugfix",
+            "entity": "记分板",
+            "field": "打开时不更新",
+            "before": null,
+            "after": "修复了记分板在打开时不更新的问题",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-09 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a case where the scoreboard wouldn't update while open."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-037",
+            "category": "stability",
+            "entity": "游戏稳定性",
+            "field": "稳定性改进",
+            "before": null,
+            "after": "各种稳定性改进",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-09 · Counter-Strike 2 Update",
+                "excerpt": "Various stability improvements."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-038",
+            "category": "bugfix",
+            "entity": "购买菜单拾取武器",
+            "field": "通过购买菜单拾取掉落武器失败",
+            "before": null,
+            "after": "修复了通过购买菜单拾取掉落武器失败的问题",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Fixed case where picking up dropped weapons through the Buy Menu would fail to complete."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-039",
+            "category": "ui",
+            "entity": "自定义涂装扩展",
+            "field": "添加专用覆盖遮罩纹理选项",
+            "before": null,
+            "after": "添加了包含专用覆盖遮罩纹理的选项",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Updated \"Custom Paint Job Extended\" Added option to include a dedicated overlay mask texture"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-040",
+            "category": "ui",
+            "entity": "自定义涂装扩展",
+            "field": "添加独立覆盖UV随机化选项",
+            "before": null,
+            "after": "添加了设置独立覆盖UV随机化（与albedo UV随机化分开）的选项",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added option to set unique overlay UV randomization separate from albedo UV randomization"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-041",
+            "category": "performance",
+            "entity": "记分板",
+            "field": "性能成本降低",
+            "before": null,
+            "after": "降低了显示记分板的性能成本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Reduced the performance cost of showing the scoreboard."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-042",
+            "category": "bugfix",
+            "entity": "材质混合效果",
+            "field": "靠近时消失",
+            "before": null,
+            "after": "修复了材质混合效果在靠近时消失的问题（例如Inferno香蕉道桶上的污垢）",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a case where material blending effects would disappear when you got too close (e.g. the dirt on the barrels in Inferno Banana)."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-043",
+            "category": "ui",
+            "entity": "贴纸旋转精度",
+            "field": "精度提升",
+            "before": null,
+            "after": "贴纸旋转精度提升至半度增量",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Increased sticker rotation precision to allow half-degree increments on application screen."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-044",
+            "category": "scripting",
+            "entity": "Instance",
+            "field": "添加QueueAfterThinks",
+            "before": null,
+            "after": "添加了Instance.QueueAfterThinks",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added Instance.QueueAfterThinks"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-045",
+            "category": "scripting",
+            "entity": "Instance",
+            "field": "添加OnWeaponDrop",
+            "before": null,
+            "after": "添加了Instance.OnWeaponDrop",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added Instance.OnWeaponDrop"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-046",
+            "category": "scripting",
+            "entity": "CSWeaponBase",
+            "field": "添加GetOriginalOwner",
+            "before": null,
+            "after": "添加了CSWeaponBase.GetOriginalOwner",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added CSWeaponBase.GetOriginalOwner"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-047",
+            "category": "bugfix",
+            "entity": "脚本注册命令崩溃",
+            "field": "崩溃修复",
+            "before": null,
+            "after": "修复了当传递给Instance.RegisterCheatCommand的名称与现有命令冲突时的崩溃",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a crash when the name passed to Instance.RegisterCheatCommand collided with an existing command."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-048",
+            "category": "scripting",
+            "entity": "脚本加载错误",
+            "field": "添加文件名和行号",
+            "before": null,
+            "after": "在脚本加载的CompileModule步骤中捕获的错误中添加了文件名和行号",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added file name and line number to errors caught during the CompileModule step of script loading."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-049",
+            "category": "scripting",
+            "entity": "vts资源",
+            "field": "移除支持",
+            "before": null,
+            "after": "移除了对已弃用的vts资源的支持",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Removed support for deprecated vts assets."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-050",
+            "category": "engine",
+            "entity": "引擎代码",
+            "field": "更新至最新Source 2版本",
+            "before": null,
+            "after": "引擎代码更新至最新版本的Source 2",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Updated engine code to the latest version of Source 2"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-051",
+            "category": "map_pool",
+            "entity": "社区地图",
+            "field": "移除地图",
+            "before": null,
+            "after": "从所有游戏模式中移除了Warden, Stronghold, Alpine, Sanctum",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Removed community maps: Warden, Stronghold, Alpine, and Sanctum from all game modes"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-052",
+            "category": "map_pool",
+            "entity": "社区地图",
+            "field": "添加地图到竞技/休闲/死亡竞赛",
+            "before": null,
+            "after": "添加Boulder, Fachwerk, Shelter到竞技、休闲和死亡竞赛模式",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added community maps Boulder, Fachwerk, and Shelter to Competitive, Casual, and Deathmatch modes"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-053",
+            "category": "map_pool",
+            "entity": "社区地图",
+            "field": "添加地图到双人模式",
+            "before": null,
+            "after": "添加Debris和El Dorado到双人模式",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Added community maps Debris and El Dorado to Wingman mode"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-054",
+            "category": "map_update",
+            "entity": "Cache地图",
+            "field": "各种裁剪调整",
+            "before": null,
+            "after": "Cache进行了各种裁剪调整",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Cache Various clipping adjustments"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-055",
+            "category": "map_update",
+            "entity": "Dust II地图",
+            "field": "修复Outside Tunnel像素间隙",
+            "before": null,
+            "after": "修复了Dust II Outside Tunnel的像素间隙",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Dust II Fixed pixel gap Outside Tunnel"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-056",
+            "category": "map_update",
+            "entity": "Dust II地图",
+            "field": "Outside Tunnel裁剪调整",
+            "before": null,
+            "after": "Dust II Outside Tunnel进行了裁剪调整",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Dust II Clipping adjustment Outside Tunnel"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-057",
+            "category": "map_update",
+            "entity": "Inferno地图",
+            "field": "修复Top of Mid像素提升",
+            "before": null,
+            "after": "修复了Inferno Top of Mid的像素提升问题",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-08 · Counter-Strike 2 Update",
+                "excerpt": "Inferno Clipping fix to prevent pixel boost at Top of Mid"
+              }
+            ],
+            "display_group": "appendix"
+          }
+        ],
+        "official_intents": []
+      },
+      "analysis": {
+        "executive_summary_zh": "CS2近期更新聚焦于C4爆炸机制重做、地图池轮换、新收藏品及社区地图调整，同时优化了性能与Steam China体验。这些改动强化了竞技平衡与长线运营，但对快节奏爆破模式需谨慎适配。",
+        "items": [
+          {
+            "id": "A-001",
+            "title_zh": "C4爆炸机制重做增强战术深度",
+            "conclusion_zh": "CS2将C4爆炸伤害从瞬间应用改为冲击波扩散，并移除全图最小伤害，同时增加对掉落武器的冲击力。这提升了炸弹攻防的战术博弈，但可能增加学习成本。",
+            "fact_ids": [
+              "F-001",
+              "F-003",
+              "F-004",
+              "F-005",
+              "F-006"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破模式以快节奏和清晰反馈为核心，引入冲击波扩散和武器冲击力可能拖慢节奏并增加理解门槛，但可考虑简化版（如仅保留伤害范围重设计）以丰富战术。"
+          },
+          {
+            "id": "A-002",
+            "title_zh": "地图池轮换保持竞技新鲜感",
+            "conclusion_zh": "CS2将Cache加入Active Duty并移除Overpass，同时轮换社区地图，维持了地图池的活力与竞技多样性。",
+            "fact_ids": [
+              "F-009",
+              "F-010",
+              "F-051",
+              "F-052",
+              "F-053"
+            ],
+            "confidence": "high",
+            "transferability": "transferable",
+            "rationale_zh": "CF经典爆破模式可直接借鉴定期轮换地图池的策略，以保持玩家新鲜感和竞技平衡，但需确保轮换频率与玩家适应节奏匹配。"
+          },
+          {
+            "id": "A-003",
+            "title_zh": "新收藏品与赛季更新驱动长线运营",
+            "conclusion_zh": "CS2新增Spy Tech等武器收藏品、Ranked Series贴纸，并开启第五赛季，通过经济系统更新维持玩家投入。",
+            "fact_ids": [
+              "F-011",
+              "F-012",
+              "F-013",
+              "F-016",
+              "F-017"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破模式可引入赛季制与收藏品系统，但需避免过度商业化影响核心枪法体验，可设计为纯外观奖励且不影响平衡。"
+          },
+          {
+            "id": "A-004",
+            "title_zh": "性能优化与Steam China适配提升稳定性",
+            "conclusion_zh": "CS2降低记分板性能成本并更新引擎，同时为Steam China添加Workshop地图和社区服务器入口，优化了不同区域的体验。",
+            "fact_ids": [
+              "F-027",
+              "F-028",
+              "F-041",
+              "F-050"
+            ],
+            "confidence": "high",
+            "transferability": "transferable",
+            "rationale_zh": "CF经典爆破模式可借鉴性能优化和区域化适配，确保低配设备流畅运行，并针对特定市场（如中国）提供定制化社区功能。"
+          },
+          {
+            "id": "A-005",
+            "title_zh": "炸弹伤害预览与道具交互提升信息透明度",
+            "conclusion_zh": "CS2在炸弹可听时显示伤害预览，并让爆炸与烟雾、燃烧弹交互，增强了玩家决策信息。",
+            "fact_ids": [
+              "F-007",
+              "F-008"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破模式可引入类似伤害预览机制以降低学习成本，但爆炸与道具交互可能增加复杂度，需评估是否契合快节奏定位。"
+          }
+        ],
+        "trend_summary_zh": "CS2近期更新呈现竞技平衡强化、长线运营驱动、稳定性提升三大方向，同时兼顾区域化适配。",
+        "trend_signals": [
+          {
+            "dimension": "competitive_balance",
+            "label_zh": "竞技平衡",
+            "direction": "strengthening",
+            "summary_zh": "通过C4爆炸机制重做（F-001, F-004, F-006）和地图池轮换（F-009, F-010）强化竞技深度与公平性。",
+            "fact_ids": [
+              "F-001",
+              "F-004",
+              "F-006",
+              "F-009",
+              "F-010"
+            ],
+            "update_count": 2
+          },
+          {
+            "dimension": "long_term_operation",
+            "label_zh": "长线运营",
+            "direction": "strengthening",
+            "summary_zh": "通过新赛季（F-011）、收藏品轮换（F-012, F-013, F-014, F-015）和限时商店（F-017）维持玩家投入。",
+            "fact_ids": [
+              "F-011",
+              "F-012",
+              "F-013",
+              "F-014",
+              "F-015",
+              "F-017"
+            ],
+            "update_count": 2
+          },
+          {
+            "dimension": "stability",
+            "label_zh": "稳定性",
+            "direction": "strengthening",
+            "summary_zh": "通过引擎更新（F-050）和性能优化（F-041）提升稳定性，并针对Steam China优化UI（F-027, F-028）。",
+            "fact_ids": [
+              "F-041",
+              "F-050",
+              "F-027",
+              "F-028"
+            ],
+            "update_count": 2
+          }
+        ]
+      },
+      "review": {
+        "status": "pass",
+        "summary_zh": "审核通过：所有事实均有官方来源且定位准确，before/after无臆造，分析引用存在的事实，事实/意图/推断三层清晰，趋势结论由跨版本事实支撑，事实已原子化。",
+        "issues": []
+      },
+      "trace": [
+        {
+          "stage": "extractor",
+          "action": "initial_extract",
+          "round": 0,
+          "summary_zh": "完成事实与官方意图抽取",
+          "recorded_at": "2026-07-30T05:11:03.771935Z"
+        },
+        {
+          "stage": "analyst",
+          "action": "initial_analysis",
+          "round": 0,
+          "summary_zh": "完成项目适配分析",
+          "recorded_at": "2026-07-30T05:11:14.853889Z"
+        },
+        {
+          "stage": "reviewer",
+          "action": "review",
+          "round": 0,
+          "summary_zh": "审核通过：所有事实均有官方来源且定位准确，before/after无臆造，分析引用存在的事实，事实/意图/推断三层清晰，趋势结论由跨版本事实支撑，事实已原子化。",
+          "recorded_at": "2026-07-30T05:11:16.636895Z"
+        }
+      ]
+    }
+  }
+}

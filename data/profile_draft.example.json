@@ -1,0 +1,16 @@
+{
+  "project_id": "cf-reference",
+  "version": "0.2",
+  "name": "我的项目画像",
+  "summary_zh": "在这里替换成你的真实项目背景。",
+  "core_rules": [
+    "核心模式与胜负条件"
+  ],
+  "design_priorities": [
+    "当前最重要的体验目标"
+  ],
+  "constraints": [
+    "不可突破的设计或生产约束"
+  ]
+}
+

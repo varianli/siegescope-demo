@@ -1,0 +1,792 @@
+{
+  "data": {
+    "run_id": "r6_y11s22_midseason_20260714_20260729T181648Z",
+    "generated_at": "2026-07-29T18:16:48.087831+00:00",
+    "model": "deepseek-v4-flash",
+    "model_calls": 3,
+    "source_metadata": [
+      {
+        "source_id": "patch_notes",
+        "role": "patch_fact",
+        "title": "Y11S2.2 MID-SEASON PATCH NOTES",
+        "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+        "retrieved_at": "2026-07-29T18:16:04.870985+00:00"
+      },
+      {
+        "source_id": "designer_notes",
+        "role": "official_intent",
+        "title": "DESIGNER'S NOTES: Y11S2.2 MID-SEASON UPDATE",
+        "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/77rztlEyeqhZVqROCW0ZV7/designers-notes-y11s22-midseason-update",
+        "retrieved_at": "2026-07-29T18:16:06.173840+00:00"
+      }
+    ],
+    "project_profile": {
+      "project_id": "cf-reference",
+      "version": "0.1",
+      "name": "CF 经典爆破模式（虚拟画像）",
+      "summary_zh": "用于面试原型的可编辑参照画像：强调快节奏回合制爆破、清晰枪法反馈、低理解门槛和团队攻防。它不代表任何真实内部项目资料。",
+      "core_rules": [
+        "以经典爆破为主要参照场景",
+        "回合制攻防与经济/装备选择共同塑造局内节奏",
+        "击杀、下包、拆包和时间压力形成主要胜负路径"
+      ],
+      "design_priorities": [
+        "枪法反馈直接且易读",
+        "规则学习成本可控",
+        "攻防节奏清晰",
+        "改动需要兼顾普通玩家可感知性和竞技空间"
+      ],
+      "constraints": [
+        "当前仅为虚拟画像，之后由用户替换",
+        "不假设拥有彩六式干员技能系统",
+        "不得把竞品官方意图直接当成自身项目结论",
+        "画像修改必须由用户显式发布新版本"
+      ]
+    },
+    "workflow": {
+      "case_id": "r6_y11s22_midseason_20260714",
+      "status": "passed",
+      "revision_rounds": 0,
+      "extraction": {
+        "summary_zh": "Y11S2.2中期更新包含鼠标键盘支持、1v1炸弹模式回归、地图轮换、匹配调整、设置变更、多位干员平衡调整及BUG修复。",
+        "facts": [
+          {
+            "id": "F-001",
+            "category": "feature",
+            "entity": "console",
+            "field": "mouse_and_keyboard_support",
+            "before": null,
+            "after": "allowed in PC crossplay pool, forbidden in other pools",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "MOUSE & KEYBOARD SUPPORT ON CONSOLES",
+                "excerpt": "M&K is coming to consoles! Their use will be allowed in the PC crossplay pool, but will still be forbidden in other pools."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-002",
+            "category": "feature",
+            "entity": "arcade_1v1_bomb",
+            "field": "mode_status",
+            "before": null,
+            "after": "returned with changes",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "ARCADE 1v1 BOMB",
+                "excerpt": "1v1 is back. After listening closely to community feedback, we’ve rolled out a set of changes aimed at making matches faster, fairer, and more competitive."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-003",
+            "category": "map_pool",
+            "entity": "map_pool",
+            "field": "added_maps",
+            "before": null,
+            "after": "Coastline, Consulate, Outback",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "MAP POOL",
+                "excerpt": "Coastline, Consulate, and Outback have been added to the pool and House has been removed."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-004",
+            "category": "map_pool",
+            "entity": "map_pool",
+            "field": "removed_maps",
+            "before": null,
+            "after": "House",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "MAP POOL",
+                "excerpt": "Coastline, Consulate, and Outback have been added to the pool and House has been removed."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-006",
+            "category": "game_mode",
+            "entity": "operator_attrition",
+            "field": "replaces_operator_ban",
+            "before": null,
+            "after": "true",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "SETTINGS",
+                "excerpt": "Operator Attrition replaces Operator Ban."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-007",
+            "category": "game_mode",
+            "entity": "operator_attrition",
+            "field": "banned_operators",
+            "before": null,
+            "after": "Montagne, Blackbeard, Blitz, Clash",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "SETTINGS",
+                "excerpt": "Every Operator can be played, except Montagne, Blackbeard, Blitz, and Clash."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-008",
+            "category": "game_mode",
+            "entity": "preparation_phase",
+            "field": "duration",
+            "before": "30 seconds",
+            "after": "15 seconds",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "SETTINGS",
+                "excerpt": "Preparation Phase lasts 15 seconds instead of 30."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-009",
+            "category": "game_mode",
+            "entity": "objective_site_location",
+            "field": "reveal_timing",
+            "before": null,
+            "after": "revealed at beginning of round",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "SETTINGS",
+                "excerpt": "Objective site location is revealed at the beginning of the round."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-010",
+            "category": "game_mode",
+            "entity": "reinforcements_pool",
+            "field": "count",
+            "before": "10",
+            "after": "6",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "SETTINGS",
+                "excerpt": "Reinforcements pool has been reduced from 10 to 6."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-011",
+            "category": "operator",
+            "entity": "dokkaebi",
+            "field": "jegeo_payload_cooldown_type",
+            "before": "global ability",
+            "after": "per-target",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "DOKKAEBI",
+                "excerpt": "Cooldown is now per-target (from global ability)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-012",
+            "category": "operator",
+            "entity": "dokkaebi",
+            "field": "jegeo_payload_cooldown",
+            "before": "7 seconds",
+            "after": "14 seconds",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "DOKKAEBI",
+                "excerpt": "Cooldown: 14 seconds (from 7)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-013",
+            "category": "operator",
+            "entity": "wamai",
+            "field": "mag_net_charge_update_frequency",
+            "before": "40 seconds",
+            "after": "20 seconds",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "WAMAI",
+                "excerpt": "Charge update frequency 20s (was 40s)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-014",
+            "category": "operator",
+            "entity": "wamai",
+            "field": "mag_net_max_charges",
+            "before": "6",
+            "after": "7",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "WAMAI",
+                "excerpt": "Total maximum Charges 7 (was 6)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-015",
+            "category": "operator",
+            "entity": "wamai",
+            "field": "mag_net_activation_time",
+            "before": "1.5 seconds",
+            "after": "0.5 seconds",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "WAMAI",
+                "excerpt": "Reduced activation time to 0.5s (was 1.5s)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-016",
+            "category": "operator",
+            "entity": "wamai",
+            "field": "loadout_gadgets_added",
+            "before": null,
+            "after": "Deployable Shield",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "WAMAI",
+                "excerpt": "Added Deployable Shield."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-017",
+            "category": "operator",
+            "entity": "wamai",
+            "field": "loadout_gadgets_replaced",
+            "before": "Impact Grenades",
+            "after": "C4",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "WAMAI",
+                "excerpt": "Replaced Impact Grenades with C4."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-018",
+            "category": "operator",
+            "entity": "jäger",
+            "field": "speed",
+            "before": "2",
+            "after": "3",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "JÄGER",
+                "excerpt": "Speed: 3 (was 2)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-019",
+            "category": "operator",
+            "entity": "jäger",
+            "field": "health",
+            "before": "2",
+            "after": "1",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "JÄGER",
+                "excerpt": "Health: 1 (was 2)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-020",
+            "category": "operator",
+            "entity": "zofia",
+            "field": "ks79_concussion_ammo",
+            "before": "2",
+            "after": "3",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "ZOFIA",
+                "excerpt": "Concussion Grenades ammunition increased to 3 (was 2)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-021",
+            "category": "operator",
+            "entity": "zofia",
+            "field": "ks79_impact_ammo",
+            "before": "2",
+            "after": "3",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "ZOFIA",
+                "excerpt": "Impact Grenades ammunition increased to 3 (was 2)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-022",
+            "category": "weapon",
+            "entity": "416-c",
+            "field": "vertical_recoil",
+            "before": null,
+            "after": "reduced on all burst stages",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "416-C",
+                "excerpt": "Vertical: Reduced Vertical recoil on all burst stages."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-023",
+            "category": "weapon",
+            "entity": "416-c",
+            "field": "horizontal_recoil",
+            "before": null,
+            "after": "smoothed lateral recoil on all burst stages",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "416-C",
+                "excerpt": "Horizontal: Smoothed lateral recoil on all burst stages."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-024",
+            "category": "weapon",
+            "entity": "416-c",
+            "field": "recoil_evolution_start_bullet",
+            "before": "8",
+            "after": "10",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "416-C",
+                "excerpt": "The hardest part of the recoil will start on bullet 10 instead of 8, also has been generally softened."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-025",
+            "category": "operator",
+            "entity": "rauora",
+            "field": "dom_panel_cooldown",
+            "before": "3 seconds",
+            "after": "1 second",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "RAUORA",
+                "excerpt": "Reduced cooldown between shots to 1s (was 3s)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-026",
+            "category": "operator",
+            "entity": "melusi",
+            "field": "banshee_area_of_effect",
+            "before": "4 meters",
+            "after": "4.3 meters",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "MELUSI",
+                "excerpt": "Increased area of effect to 4.3m (was 4m)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-027",
+            "category": "operator",
+            "entity": "twitch",
+            "field": "shock_drone_laser_charge_refill_time",
+            "before": "30 seconds",
+            "after": "28 seconds",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "TWITCH",
+                "excerpt": "Reduced laser charges refill time to 28s (was 30s)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-028",
+            "category": "operator",
+            "entity": "lesion",
+            "field": "gu_mine_refill_time",
+            "before": "30 seconds",
+            "after": "25 seconds",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "LESION",
+                "excerpt": "Reduced refill time to 25s (was 30s)."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-029",
+            "category": "bug_fix",
+            "entity": "mute",
+            "field": "signal_disruptor_disables_sights_on_xk23",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "GAMEPLAY",
+                "excerpt": "FIXED – Mute's Signal Disruptor will disable the ACOG or Holo sights when equipped on the XK23."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-030",
+            "category": "bug_fix",
+            "entity": "xk23",
+            "field": "magazine_spawn_location_on_reload",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "GAMEPLAY",
+                "excerpt": "FIXED – XK23 Magazine briefly spawns at wrong location when cancelling a tactical reload and then reloading an empty magazine."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-031",
+            "category": "bug_fix",
+            "entity": "ai",
+            "field": "gadget_deployment_on_kanal",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "GAMEPLAY",
+                "excerpt": "FIXED – AI do not deploy their gadgets in the Kanal map's 1F Security room and 1F Map Room."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-032",
+            "category": "bug_fix",
+            "entity": "voice_chat",
+            "field": "microphone_icon_greyed_out",
+            "before": null,
+            "after": "fixed",
+            "evidence": [
+              {
+                "source_id": "patch_notes",
+                "locator": "USER EXPERIENCE",
+                "excerpt": "FIXED – Sometimes microphone icons are greyed out and players are unable to communicate with voice chat."
+              }
+            ],
+            "display_group": "appendix"
+          }
+        ],
+        "official_intents": [
+          {
+            "id": "I-001",
+            "summary_zh": "Wamai的改动旨在强化其作为灵活、反应型捕弹者的角色，与Jäger形成差异化。",
+            "fact_ids": [
+              "F-013",
+              "F-014",
+              "F-015",
+              "F-016",
+              "F-017"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "OPERATOR BALANCING",
+                "excerpt": "Wamai and Jäger occupy a similar space as projectile denial operators, and our goal is to maintain their shared role while further differentiating their gameplay. ... With this set of changes, we are emphasizing that reactive playstyle by making Mag‑Nets more available and responsive, while also expanding his loadout flexibility."
+              }
+            ]
+          },
+          {
+            "id": "I-002",
+            "summary_zh": "Dokkaebi的改动旨在减少对同一防守方的重复压制，提供更清晰的恢复窗口，并鼓励更策略性的目标选择。",
+            "fact_ids": [
+              "F-011",
+              "F-012"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "DOKKAEBI",
+                "excerpt": "A longer per-target cooldown reduces repeated pressure on the same defenders, providing clearer recovery windows. ... The new cooldown system also encourages Dokkaebi to distribute the activations more thoughtfully."
+              }
+            ]
+          },
+          {
+            "id": "I-003",
+            "summary_zh": "Jäger的改动旨在通过恢复3速1甲和改善416-C后坐力，强化其机动性和作为简单直接捕弹者的角色。",
+            "fact_ids": [
+              "F-018",
+              "F-019",
+              "F-022",
+              "F-023",
+              "F-024"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "JÄGER",
+                "excerpt": "Jäger will return to a 3 Speed - 1 Health configuration, reinforcing his strength in mobility. ... Additionally, we are improving the recoil control of the 416‑C to increase its consistency."
+              }
+            ]
+          },
+          {
+            "id": "I-004",
+            "summary_zh": "Zofia的改动旨在通过增加KS79 Lifeline弹药，给予她更多灵活性和全场存在感。",
+            "fact_ids": [
+              "F-020",
+              "F-021"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "ZOFIA",
+                "excerpt": "This adjustment is intended to give Zofia more flexibility and presence throughout the round, allowing her to apply her utility more consistently while reinforcing her role as a versatile and adaptable attacker."
+              }
+            ]
+          },
+          {
+            "id": "I-005",
+            "summary_zh": "416-C的后坐力调整旨在提高其一致性，特别是在远距离交战中，同时保持技能天花板。",
+            "fact_ids": [
+              "F-022",
+              "F-023",
+              "F-024"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "REFINEMENT CHANGES",
+                "excerpt": "As part of the broader adjustments aimed at reinforcing Jäger’s role, we are smoothing the recoil of the 416‑C to improve its consistency, especially in longer‑range engagements. ... Our goal is to support Jäger’s identity as a more straightforward catcher, allowing both experienced players and newcomers to engage effectively without lowering the skill ceiling tied to recoil control."
+              }
+            ]
+          },
+          {
+            "id": "I-006",
+            "summary_zh": "Rauora的调整旨在平滑一些尴尬的交互，使其能力更舒适可靠。",
+            "fact_ids": [
+              "F-025"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "RAUORA",
+                "excerpt": "This adjustment smooths out some remaining awkward interactions, making Rauora’s ability more comfortable and reliable to use in practice."
+              }
+            ]
+          },
+          {
+            "id": "I-007",
+            "summary_zh": "Melusi的改动旨在提高Banshee的放置宽容度和可用性，而不改变其核心影响。",
+            "fact_ids": [
+              "F-026"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "MELUSI",
+                "excerpt": "A minor increase to Banshee’s area of effect improves placement forgiveness and overall usability, without changing its core impact."
+              }
+            ]
+          },
+          {
+            "id": "I-008",
+            "summary_zh": "Twitch的改动旨在略微增加管理良好的无人机的回报，提高其在一局中的一致性。",
+            "fact_ids": [
+              "F-027"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "TWITCH",
+                "excerpt": "Reducing the Shock Drone charge time slightly increases the payoff for well‑managed drones, improving their consistency over the course of a round."
+              }
+            ]
+          },
+          {
+            "id": "I-009",
+            "summary_zh": "Lesion的改动旨在增强其长期存在感，使存活的陷阱在回合后期保持相关性。",
+            "fact_ids": [
+              "F-028"
+            ],
+            "evidence": [
+              {
+                "source_id": "designer_notes",
+                "locator": "LESION",
+                "excerpt": "Faster Gu Mine refills enhance Lesion’s long‑term presence, allowing surviving traps to maintain relevance deeper into the round."
+              }
+            ]
+          }
+        ]
+      },
+      "analysis": {
+        "executive_summary_zh": "基于《彩虹六号：围攻》Y11S2.2中期更新，提炼出对CF经典爆破模式有参考价值的平衡与设计思路。核心结论包括：1) 通过差异化角色定位（如Wamai与Jäger）实现技能互补，避免同质化；2) 调整技能冷却机制（如Dokkaebi改为单目标冷却）以降低重复压制，提升策略性；3) 优化武器后坐力（如416-C）以改善枪法反馈，兼顾新手与高手；4) 增加资源数量（如Zofia弹药）提升灵活性和存在感。这些改动均与CF项目强调的快节奏、清晰枪法反馈和低学习门槛高度适配。",
+        "items": [
+          {
+            "id": "A-001",
+            "title_zh": "差异化角色定位可避免技能同质化",
+            "conclusion_zh": "Wamai与Jäger同为投掷物拦截者，但通过调整Wamai的磁吸网充能频率、最大数量、激活时间和装备（增加可部署盾牌、C4），强化其灵活、反应型玩法，与Jäger的简单直接形成差异。CF项目若引入类似技能，应确保不同角色有明确的功能区分，避免重叠。",
+            "fact_ids": [
+              "F-013",
+              "F-014",
+              "F-015",
+              "F-016",
+              "F-017",
+              "F-018",
+              "F-019"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF项目当前无干员技能系统，但若未来引入类似投掷物拦截机制，可借鉴此差异化思路。核心在于通过数值和装备调整塑造不同玩法风格，符合CF设计优先级中的'规则学习成本可控'和'攻防节奏清晰'。"
+          },
+          {
+            "id": "A-002",
+            "title_zh": "技能冷却改为单目标机制可降低重复压制",
+            "conclusion_zh": "Dokkaebi的逻辑炸弹冷却从全局7秒改为单目标14秒，减少对同一防守方的连续压制，提供更清晰的恢复窗口，并鼓励策略性目标选择。CF项目若存在类似范围压制技能，可考虑采用单目标或区域冷却，避免单一玩家被连续压制，提升对抗公平性。",
+            "fact_ids": [
+              "F-011",
+              "F-012"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF项目强调快节奏和清晰反馈，单目标冷却机制可防止技能滥用，降低新手被连续压制的挫败感，同时保留策略深度，符合'改动需要兼顾普通玩家可感知性和竞技空间'。"
+          },
+          {
+            "id": "A-003",
+            "title_zh": "武器后坐力平滑化可提升枪法反馈一致性",
+            "conclusion_zh": "Jäger的416-C步枪通过减少垂直后坐力、平滑水平后坐力、将最难控制段延后至第10发，提高了远距离交战的稳定性，同时保留技能天花板。CF项目可借鉴此思路，通过调整后坐力曲线（如延迟高后坐力段出现）来优化枪法反馈，使新手更容易上手，高手仍有微操空间。",
+            "fact_ids": [
+              "F-022",
+              "F-023",
+              "F-024"
+            ],
+            "confidence": "high",
+            "transferability": "transferable",
+            "rationale_zh": "CF项目核心是枪法反馈直接易读，后坐力平滑化直接提升射击手感，且不依赖干员技能系统，可独立应用于武器设计。符合'枪法反馈直接且易读'和'规则学习成本可控'。"
+          },
+          {
+            "id": "A-004",
+            "title_zh": "增加资源数量可提升角色灵活性和存在感",
+            "conclusion_zh": "Zofia的KS79 Lifeline震撼弹和冲击弹各增加1发（从2到3），使其能更频繁地使用技能，增强全场存在感。CF项目若引入类似有限资源技能（如闪光弹、烟雾弹），可适当增加携带数量，让玩家在回合中有更多决策机会，提升策略深度。",
+            "fact_ids": [
+              "F-020",
+              "F-021"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF项目有经济/装备选择系统，增加资源数量直接提升玩家在局内的灵活性和存在感，符合'回合制攻防与经济/装备选择共同塑造局内节奏'。但需平衡资源与回合时长，避免过度拖沓。"
+          },
+          {
+            "id": "A-005",
+            "title_zh": "缩短技能冷却或充能时间可增强长期存在感",
+            "conclusion_zh": "Lesion的蛊雷充能时间从30秒降至25秒，Twitch的无人机激光充能时间从30秒降至28秒，均旨在增强技能在回合后期的相关性。CF项目若存在随时间恢复的技能或装备，可适当缩短恢复周期，鼓励玩家在回合中后期仍能使用关键道具，维持攻防张力。",
+            "fact_ids": [
+              "F-027",
+              "F-028"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF项目节奏快，缩短充能时间可确保技能在回合后期仍有价值，避免前期用完即废，符合'击杀、下包、拆包和时间压力形成主要胜负路径'。但需注意不要过度强化技能，影响枪法核心。"
+          }
+        ]
+      },
+      "review": {
+        "status": "pass",
+        "summary_zh": "审核通过。所有事实均有官方来源和定位，before/after 准确，官方意图与玩家结果区分清晰，分析引用存在的事实，事实/意图/推断三层未混淆。事实已原子化，无含糊表述。",
+        "issues": []
+      },
+      "trace": [
+        {
+          "stage": "extractor",
+          "action": "initial_extract",
+          "round": 0,
+          "summary_zh": "完成事实与官方意图抽取",
+          "recorded_at": "2026-07-29T18:16:33.484864Z"
+        },
+        {
+          "stage": "analyst",
+          "action": "initial_analysis",
+          "round": 0,
+          "summary_zh": "完成项目适配分析",
+          "recorded_at": "2026-07-29T18:16:46.063975Z"
+        },
+        {
+          "stage": "reviewer",
+          "action": "review",
+          "round": 0,
+          "summary_zh": "审核通过。所有事实均有官方来源和定位，before/after 准确，官方意图与玩家结果区分清晰，分析引用存在的事实，事实/意图/推断三层未混淆。事实已原子化，无含糊表述。",
+          "recorded_at": "2026-07-29T18:16:48.085830Z"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "run_id": "cs2_recent5_20260730_20260730T071802368051Z",
+    "generated_at": "2026-07-30T07:18:02.369050+00:00",
+    "model": "deepseek-v4-flash",
+    "model_calls": 3,
+    "failure_trace": null,
+    "source_set_id": "counter-strike-recent-5",
+    "update_limit": 1,
+    "game_id": "counter-strike",
+    "source_metadata": [
+      {
+        "source_id": "cs2_recent5_official_updates",
+        "role": "patch_fact",
+        "title": "Counter-Strike 2 · Recent 5 Official Updates",
+        "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=730&count=30&maxlength=0&format=json",
+        "retrieved_at": "2026-07-30T07:17:46.466157+00:00"
+      }
+    ],
+    "project_profile": {
+      "project_id": "cf-reference",
+      "version": "0.1",
+      "name": "CF 经典爆破模式（虚拟画像）",
+      "summary_zh": "用于面试原型的可编辑参照画像：强调快节奏回合制爆破、清晰枪法反馈、低理解门槛和团队攻防。它不代表任何真实内部项目资料。",
+      "core_rules": [
+        "以经典爆破为主要参照场景",
+        "回合制攻防与经济/装备选择共同塑造局内节奏",
+        "击杀、下包、拆包和时间压力形成主要胜负路径"
+      ],
+      "design_priorities": [
+        "枪法反馈直接且易读",
+        "规则学习成本可控",
+        "攻防节奏清晰",
+        "改动需要兼顾普通玩家可感知性和竞技空间"
+      ],
+      "constraints": [
+        "当前仅为虚拟画像，之后由用户替换",
+        "不假设拥有彩六式干员技能系统",
+        "不得把竞品官方意图直接当成自身项目结论",
+        "画像修改必须由用户显式发布新版本"
+      ]
+    },
+    "workflow": {
+      "case_id": "cs2_recent5_20260730",
+      "status": "passed",
+      "revision_rounds": 0,
+      "extraction": {
+        "summary_zh": "2026年7月29日CS2更新：上架Ranked Series贴纸，部分收入分成给选手、战队和赛事方；科隆2026商店物品可购买至9月29日；修复工具模式脚本加载失败、Dead Hand收藏XP领取失败、VACnet绕过等漏洞；更新Boulder、Fachwerk、Shelter三张社区地图。",
+        "facts": [
+          {
+            "id": "F-001",
+            "category": "经济系统",
+            "entity": "Ranked Series贴纸",
+            "field": "上架状态",
+            "before": null,
+            "after": "可购买",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "The Ranked Series stickers are now available for purchase."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-002",
+            "category": "经济系统",
+            "entity": "Ranked Series贴纸",
+            "field": "收入分成比例",
+            "before": null,
+            "after": "50%版税分给选手、战队和赛事组织方",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "50% of royalties are shared with players, teams, and the tournament organizer."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-003",
+            "category": "经济系统",
+            "entity": "科隆2026商店物品",
+            "field": "购买截止日期",
+            "before": null,
+            "after": "2026年9月29日",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Items in the the Cologne 2026 Shop will be available for purchase until September 29th."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-004",
+            "category": "地图更新",
+            "entity": "Boulder",
+            "field": "版本",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Boulder Updated to the latest version from the Community Workshop ( Update Notes )"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-005",
+            "category": "地图更新",
+            "entity": "Fachwerk",
+            "field": "版本",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fachwerk Updated to the latest version from the Community Workshop ( Update Notes )"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-006",
+            "category": "地图更新",
+            "entity": "Shelter",
+            "field": "版本",
+            "before": null,
+            "after": "更新至社区工坊最新版本",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Shelter Updated to the latest version from the Community Workshop ( Update Notes )"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-007",
+            "category": "漏洞修复",
+            "entity": "工具模式脚本加载",
+            "field": "修复状态",
+            "before": "脚本在工具模式下需手动重新编译才能加载",
+            "after": "脚本自动加载",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a bug where scripts would fail to load in tools mode until a manual recompile."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-008",
+            "category": "漏洞修复",
+            "entity": "Dead Hand收藏XP领取",
+            "field": "修复状态",
+            "before": "部分用户无法领取收藏目录XP",
+            "after": "可正常领取",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a bug which prevented some users from claiming Collection Catalog XP for The Dead Hand Collection."
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-009",
+            "category": "漏洞修复",
+            "entity": "VACnet处理",
+            "field": "修复状态",
+            "before": "恶意玩家可绕过VACnet处理",
+            "after": "无法绕过",
+            "evidence": [
+              {
+                "source_id": "cs2_recent5_official_updates",
+                "locator": "2026-07-29 · Counter-Strike 2 Update",
+                "excerpt": "Fixed a bug that allowed malicious players to avoid being processed by VACnet."
+              }
+            ],
+            "display_group": "appendix"
+          }
+        ],
+        "official_intents": []
+      },
+      "analysis": {
+        "executive_summary_zh": "本次CS2更新主要围绕经济系统（Ranked Series贴纸收入分成）和社区地图更新，未涉及核心玩法或平衡性调整。对于CF经典爆破模式，收入分成机制可借鉴以增强电竞生态，但需注意与自身经济系统的适配；社区地图更新提示了地图轮换的运营思路。",
+        "items": [
+          {
+            "id": "A-001",
+            "title_zh": "收入分成机制可增强电竞生态",
+            "conclusion_zh": "CS2将Ranked Series贴纸50%版税分给选手、战队和赛事方，这种模式可激励电竞参与。CF经典爆破模式可考虑在赛事通行证或道具中引入类似分成，但需评估对自身经济系统的影响。",
+            "fact_ids": [
+              "F-001",
+              "F-002"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破模式强调团队攻防和竞技性，收入分成能吸引更多战队和选手参与，但CF的经济系统与CS2不同，需定制化设计。"
+          },
+          {
+            "id": "A-002",
+            "title_zh": "社区地图更新策略可借鉴",
+            "conclusion_zh": "CS2定期更新社区地图（Boulder、Fachwerk、Shelter）以保持新鲜感。CF经典爆破模式可引入社区地图轮换机制，但需确保地图设计符合快节奏和清晰攻防的要求。",
+            "fact_ids": [
+              "F-004",
+              "F-005",
+              "F-006"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破模式的地图需要支持快节奏和清晰攻防，社区地图需经过筛选和适配，不能直接照搬。"
+          }
+        ],
+        "trend_summary_zh": null,
+        "trend_signals": []
+      },
+      "review": {
+        "status": "pass",
+        "summary_zh": "审核通过：所有事实均有官方来源支持，分析基于存在的事实且未混淆事实/意图/推断，未发现阻断性问题。",
+        "issues": []
+      },
+      "trace": [
+        {
+          "stage": "extractor",
+          "action": "initial_extract",
+          "round": 0,
+          "summary_zh": "完成事实与官方意图抽取",
+          "recorded_at": "2026-07-30T07:17:55.895736Z"
+        },
+        {
+          "stage": "analyst",
+          "action": "initial_analysis",
+          "round": 0,
+          "summary_zh": "完成项目适配分析",
+          "recorded_at": "2026-07-30T07:18:00.078308Z"
+        },
+        {
+          "stage": "reviewer",
+          "action": "review",
+          "round": 0,
+          "summary_zh": "审核通过：所有事实均有官方来源支持，分析基于存在的事实且未混淆事实/意图/推断，未发现阻断性问题。",
+          "recorded_at": "2026-07-30T07:18:02.368051Z"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,667 @@
+{
+  "data": [
+    {
+      "game_id": "rainbow-six",
+      "sigil": "R6",
+      "name": "Rainbow Six Siege",
+      "source_set_id": "rainbow-six-recent-5",
+      "official_index_url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates",
+      "case_prefixes": [
+        "r6_"
+      ],
+      "updates": [
+        {
+          "update_id": "r6-y11s22",
+          "published_at": "2026-07-14",
+          "title": "Y11S2.2 Mid-Season Patch Notes",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes",
+          "kind": "balance",
+          "summary_zh": "主机键鼠支持、街机 1v1 炸弹模式与多名干员平衡调整。",
+          "focus_tags": [
+            "输入公平",
+            "模式规则",
+            "干员平衡"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": {
+            "major": "Y11",
+            "season": "S2",
+            "patch": "2.2",
+            "level": "patch"
+          }
+        },
+        {
+          "update_id": "r6-y11s21",
+          "published_at": "2026-06-23",
+          "title": "Y11S2.1 Patch Notes",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes",
+          "kind": "patch",
+          "summary_zh": "赛季上线后的干员、装备与体验修正。",
+          "focus_tags": [
+            "干员平衡",
+            "体验修正"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": {
+            "major": "Y11",
+            "season": "S2",
+            "patch": "2.1",
+            "level": "patch"
+          }
+        },
+        {
+          "update_id": "r6-y11s2-addendum",
+          "published_at": "2026-06-02",
+          "title": "Y11S2 Patch Notes Addendum",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5wSBB6xoqdH6slG1Pr3mbA/y11s2-patch-notes-addendum",
+          "kind": "season",
+          "summary_zh": "补充 Y11S2 赛季更新与测试服改动说明。",
+          "focus_tags": [
+            "赛季内容",
+            "测试服"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": {
+            "major": "Y11",
+            "season": "S2",
+            "patch": null,
+            "level": "season"
+          }
+        },
+        {
+          "update_id": "r6-y11s13",
+          "published_at": "2026-05-05",
+          "title": "Y11S1.3 Patch Notes",
+          "url": "https://www.ubisoft.com/ar-ae/game/rainbow-six/siege/news-updates/4QxsAbVufpV8j2TCybpb5Z/y11s13-patch-notes",
+          "kind": "patch",
+          "summary_zh": "细化多名干员资源时长、武器后坐力与体验问题。",
+          "focus_tags": [
+            "干员微调",
+            "武器手感",
+            "体验修正"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": {
+            "major": "Y11",
+            "season": "S1",
+            "patch": "1.3",
+            "level": "patch"
+          }
+        },
+        {
+          "update_id": "r6-y11s12",
+          "published_at": "2026-04-14",
+          "title": "Y11S1.2 Patch Notes",
+          "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/ivbm7sXcU7iG89d7wQtlx/y11s12-patch-notes",
+          "kind": "balance",
+          "summary_zh": "干员、装备与对局规则的阶段性平衡修正。",
+          "focus_tags": [
+            "干员平衡",
+            "装备平衡"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": {
+            "major": "Y11",
+            "season": "S1",
+            "patch": "1.2",
+            "level": "patch"
+          }
+        }
+      ],
+      "catalog_as_of": "2026-07-30",
+      "catalogued_updates": 5,
+      "fetchable_updates": 5,
+      "brief_status": "available",
+      "trend_status": "available",
+      "latest_run_id": "r6_recent5_20260730_20260730T071540093540Z"
+    },
+    {
+      "game_id": "pubg",
+      "sigil": "PB",
+      "name": "PUBG",
+      "source_set_id": "pubg-recent-5",
+      "official_index_url": "https://www.pubg.com/en/news?category=patch_notes",
+      "case_prefixes": [
+        "pubg_"
+      ],
+      "updates": [
+        {
+          "update_id": "pubg-422",
+          "published_at": "2026-07-14",
+          "title": "Patch Notes - Update 42.2",
+          "url": "https://pubg.com/en/news/10459",
+          "kind": "patch",
+          "summary_zh": "更新新手引导、街机玩法及武器与系统体验。",
+          "focus_tags": [
+            "新手体验",
+            "街机玩法",
+            "系统优化"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "pubg-421",
+          "published_at": "2026-06-16",
+          "title": "Patch Notes - Update 42.1",
+          "url": "https://www.pubg.com/en/news/10179",
+          "kind": "patch",
+          "summary_zh": "加入 Ally Duo AI 模式，并调整地图节奏和武器。",
+          "focus_tags": [
+            "AI 队友",
+            "地图节奏",
+            "武器平衡"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "pubg-412",
+          "published_at": "2026-05-12",
+          "title": "Patch Notes - Update 41.2",
+          "url": "https://www.pubg.com/en/news/10080",
+          "kind": "event",
+          "summary_zh": "引入联动内容并更新 Rumble 等竞技体验。",
+          "focus_tags": [
+            "联动活动",
+            "竞技体验"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "pubg-411",
+          "published_at": "2026-04-08",
+          "title": "Patch Notes - Update 41.1",
+          "url": "https://pubg.com/en/news/9926",
+          "kind": "patch",
+          "summary_zh": "更新 Xeno Point 等地图环境与可破坏内容。",
+          "focus_tags": [
+            "地图更新",
+            "环境交互"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "pubg-402",
+          "published_at": "2026-03-10",
+          "title": "Patch Notes - Update 40.2",
+          "url": "https://pubg.com/en/news/9809?category=patch_notes",
+          "kind": "patch",
+          "summary_zh": "周年版本的系统、工坊与问题修正。",
+          "focus_tags": [
+            "周年内容",
+            "工坊",
+            "稳定性"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        }
+      ],
+      "catalog_as_of": "2026-07-30",
+      "catalogued_updates": 5,
+      "fetchable_updates": 5,
+      "brief_status": "available",
+      "trend_status": "available",
+      "latest_run_id": "pubg_recent5_20260730_20260730T074425819416Z"
+    },
+    {
+      "game_id": "ready-or-not",
+      "sigil": "RO",
+      "name": "Ready or Not",
+      "source_set_id": "ready-or-not-recent-5",
+      "official_index_url": "https://steamcommunity.com/app/1144200/announcements/?l=english",
+      "case_prefixes": [
+        "ron_"
+      ],
+      "updates": [
+        {
+          "update_id": "ron-143",
+          "published_at": "2026-05-05",
+          "title": "Ready or Not v1.4.3 Changelog",
+          "url": "https://steamcommunity.com/ogg/1144200/announcements/detail/1831432155580572",
+          "kind": "hotfix",
+          "summary_zh": "集中修复在线认证连接与成就问题。",
+          "focus_tags": [
+            "在线稳定性",
+            "成就修复"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "ron-142",
+          "published_at": "2026-03-20",
+          "title": "Ready or Not Changelog v1.4.2",
+          "url": "https://steamcommunity.com/ogg/1144200/announcements/detail/1827626365758218",
+          "kind": "hotfix",
+          "summary_zh": "修复 Boiling Point 上线后的性能、崩溃与光照问题。",
+          "focus_tags": [
+            "性能",
+            "崩溃修复",
+            "视觉稳定性"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "ron-141",
+          "published_at": "2026-03-12",
+          "title": "RoN v1.4 Boiling Point Release Changelog (v1.4.1)",
+          "url": "https://steamcommunity.com/ogg/1144200/announcements/detail/1826992588593910",
+          "kind": "season",
+          "summary_zh": "加入新任务、武器、9-Bang、装备系统与 200 余项修正。",
+          "focus_tags": [
+            "战术内容",
+            "武器装备",
+            "AI 与性能"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "ron-lss-135",
+          "published_at": "2025-09-11",
+          "title": "LSS Patch 3 Changelogs (v1.3.5)",
+          "url": "https://steamcommunity.com/ogg/1144200/announcements/detail/1810503566425673",
+          "kind": "patch",
+          "summary_zh": "Los Sueños Stories 第三轮正式补丁与问题修复。",
+          "focus_tags": [
+            "版本修复",
+            "稳定性",
+            "战术体验"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "ron-lss-patch-2",
+          "published_at": "2025-08-07",
+          "title": "Los Sueños Stories Patch #2",
+          "url": "https://steamcommunity.com/ogg/1144200/announcements/detail/1807332909580852",
+          "kind": "patch",
+          "summary_zh": "Los Sueños Stories 第二轮正式补丁与问题修复。",
+          "focus_tags": [
+            "版本修复",
+            "稳定性",
+            "战术体验"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        }
+      ],
+      "catalog_as_of": "2026-07-30",
+      "catalogued_updates": 5,
+      "fetchable_updates": 5,
+      "brief_status": "available",
+      "trend_status": "available",
+      "latest_run_id": "ron_recent5_20260730_20260730T090354987105Z"
+    },
+    {
+      "game_id": "counter-strike",
+      "sigil": "CS",
+      "name": "Counter-Strike 2",
+      "source_set_id": "counter-strike-recent-5",
+      "official_index_url": "https://www.counter-strike.net/news/updates?l=english",
+      "case_prefixes": [
+        "cs2_"
+      ],
+      "updates": [
+        {
+          "update_id": "cs2-20260729",
+          "published_at": "2026-07-29",
+          "title": "Counter-Strike 2 Update - 07/29/2026",
+          "url": "https://www.counter-strike.net/news/updates?l=english",
+          "kind": "patch",
+          "summary_zh": "更新科隆 Major 内容，并修正地图脚本与地图问题。",
+          "focus_tags": [
+            "电竞赛事",
+            "地图工具",
+            "地图修正"
+          ],
+          "independently_fetchable": false,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "cs2-20260721",
+          "published_at": "2026-07-21",
+          "title": "Counter-Strike 2 Update - 07/21/2026",
+          "url": "https://www.counter-strike.net/news/updates?l=english",
+          "kind": "patch",
+          "summary_zh": "调整 C4 伤害预览与爆炸交互，并更新社区地图。",
+          "focus_tags": [
+            "C4 规则",
+            "战术交互",
+            "地图"
+          ],
+          "independently_fetchable": false,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "cs2-20260715",
+          "published_at": "2026-07-15",
+          "title": "Counter-Strike 2 Update - 07/15/2026",
+          "url": "https://www.counter-strike.net/news/updates?l=english",
+          "kind": "patch",
+          "summary_zh": "集中更新多张社区地图版本。",
+          "focus_tags": [
+            "地图池",
+            "社区地图"
+          ],
+          "independently_fetchable": false,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "cs2-20260710",
+          "published_at": "2026-07-10",
+          "title": "Counter-Strike 2 Update - 07/10/2026",
+          "url": "https://www.counter-strike.net/news/updates?l=english",
+          "kind": "patch",
+          "summary_zh": "继续修正 C4 爆炸伤害、边界计算与物理作用。",
+          "focus_tags": [
+            "C4 平衡",
+            "爆炸规则",
+            "稳定性"
+          ],
+          "independently_fetchable": false,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "cs2-20260709",
+          "published_at": "2026-07-09",
+          "title": "Counter-Strike 2 Update - 07/09/2026",
+          "url": "https://www.counter-strike.net/news/updates?l=english",
+          "kind": "season",
+          "summary_zh": "开启 Premier 第五赛季，更新服役地图池并重做 C4 爆炸模型。",
+          "focus_tags": [
+            "Premier",
+            "地图池",
+            "C4 规则"
+          ],
+          "independently_fetchable": false,
+          "release_hierarchy": null
+        }
+      ],
+      "catalog_as_of": "2026-07-30",
+      "catalogued_updates": 5,
+      "fetchable_updates": 0,
+      "brief_status": "available",
+      "trend_status": "pending",
+      "latest_run_id": "cs2_recent5_20260730_20260730T071802368051Z"
+    },
+    {
+      "game_id": "apex-legends",
+      "sigil": "AP",
+      "name": "Apex Legends",
+      "source_set_id": "apex-legends-recent-5",
+      "official_index_url": "https://www.ea.com/games/apex-legends/apex-legends/news",
+      "case_prefixes": [
+        "apex_"
+      ],
+      "updates": [
+        {
+          "update_id": "apex-marked",
+          "published_at": "2026-07-28",
+          "title": "New Updates Coming with Marked",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/marked-game-updates",
+          "kind": "season",
+          "summary_zh": "介绍 Marked 版本的玩法、地图、战利品和排位方向。",
+          "focus_tags": [
+            "赛季玩法",
+            "地图",
+            "排位"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "apex-cyberpunk",
+          "published_at": "2026-07-07",
+          "title": "Apex Legends Cyberpunk Event",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/cyberpunk-event",
+          "kind": "event",
+          "summary_zh": "联动活动与配套玩法、平衡修正。",
+          "focus_tags": [
+            "联动活动",
+            "玩法",
+            "平衡"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "apex-overclocked-midseason",
+          "published_at": "2026-06-22",
+          "title": "Overclocked Midseason Patch Notes",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-midseason-patch-notes",
+          "kind": "balance",
+          "summary_zh": "季中版本集中调整英雄、武器和系统平衡。",
+          "focus_tags": [
+            "英雄平衡",
+            "武器平衡",
+            "季中更新"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "apex-matchmaking-test",
+          "published_at": "2026-06-08",
+          "title": "Overclocked Matchmaking Update",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-matchmaking-update",
+          "kind": "development",
+          "summary_zh": "说明匹配测试、目标与后续观察方向。",
+          "focus_tags": [
+            "匹配机制",
+            "实验",
+            "竞技体验"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "apex-overclocked",
+          "published_at": "2026-05-04",
+          "title": "Overclocked Patch Notes",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-patch-notes",
+          "kind": "season",
+          "summary_zh": "赛季版本带来英雄、武器、地图和排位更新。",
+          "focus_tags": [
+            "赛季内容",
+            "英雄",
+            "排位"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        }
+      ],
+      "catalog_as_of": "2026-07-30",
+      "catalogued_updates": 5,
+      "fetchable_updates": 5,
+      "brief_status": "catalogued",
+      "trend_status": "pending",
+      "latest_run_id": null
+    },
+    {
+      "game_id": "valorant",
+      "sigil": "VL",
+      "name": "VALORANT",
+      "source_set_id": "valorant-recent-5",
+      "official_index_url": "https://playvalorant.com/en-us/news/tags/patch-notes/",
+      "case_prefixes": [
+        "valorant_"
+      ],
+      "updates": [
+        {
+          "update_id": "valorant-1302",
+          "published_at": "2026-07-28",
+          "title": "VALORANT Patch Notes 13.02",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/",
+          "kind": "patch",
+          "summary_zh": "更新英雄能力、Retake 地图池与问题修正。",
+          "focus_tags": [
+            "英雄平衡",
+            "模式地图",
+            "修复"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "valorant-1301",
+          "published_at": "2026-07-14",
+          "title": "VALORANT Patch Notes 13.01",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-01/",
+          "kind": "balance",
+          "summary_zh": "调整英雄、武器并强化对排位操纵行为的处理。",
+          "focus_tags": [
+            "英雄平衡",
+            "武器",
+            "竞技完整性"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "valorant-1300",
+          "published_at": "2026-06-23",
+          "title": "VALORANT Patch Notes 13.00",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+          "kind": "season",
+          "summary_zh": "大版本更新英雄、地图、排位和游戏模式。",
+          "focus_tags": [
+            "大版本",
+            "地图",
+            "排位"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "valorant-1211",
+          "published_at": "2026-06-09",
+          "title": "VALORANT Patch Notes 12.11",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-12-11/",
+          "kind": "patch",
+          "summary_zh": "轻量版本维护与问题修正。",
+          "focus_tags": [
+            "维护",
+            "问题修正"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "valorant-1210",
+          "published_at": "2026-05-27",
+          "title": "VALORANT Patch Notes 12.10",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-12-10/",
+          "kind": "event",
+          "summary_zh": "加入 Skirmish 地图并更新大师赛 Pick’Ems 等内容。",
+          "focus_tags": [
+            "新地图",
+            "电竞赛事",
+            "观赛互动"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        }
+      ],
+      "catalog_as_of": "2026-07-30",
+      "catalogued_updates": 5,
+      "fetchable_updates": 5,
+      "brief_status": "catalogued",
+      "trend_status": "pending",
+      "latest_run_id": null
+    },
+    {
+      "game_id": "delta-force",
+      "sigil": "DF",
+      "name": "Delta Force",
+      "source_set_id": "delta-force-recent-5",
+      "official_index_url": "https://deltaforce.garena.com/en/news/announcement",
+      "case_prefixes": [
+        "delta_"
+      ],
+      "updates": [
+        {
+          "update_id": "delta-20260730",
+          "published_at": "2026-07-30",
+          "title": "Free Legendary Bundle & Mid-Season Balance Adjustments",
+          "url": "https://deltaforce.garena.com/en/news/announcement/JQTVNF",
+          "kind": "balance",
+          "summary_zh": "季中平衡调整并配套免费传奇礼包。",
+          "focus_tags": [
+            "季中平衡",
+            "运营激励"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "delta-20260724",
+          "published_at": "2026-07-24",
+          "title": "Mid-Season Sign-In: Choose & Conquer",
+          "url": "https://deltaforce.garena.com/en/news/announcement/8BEAAN",
+          "kind": "event",
+          "summary_zh": "季中签到与选择型活动奖励。",
+          "focus_tags": [
+            "签到活动",
+            "奖励"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "delta-20260715",
+          "published_at": "2026-07-15",
+          "title": "Uluru Ultimate Appearance: Fury",
+          "url": "https://deltaforce.garena.com/en/news/announcement/5S4BGX",
+          "kind": "event",
+          "summary_zh": "推出干员外观与配套运营内容。",
+          "focus_tags": [
+            "外观内容",
+            "商业化"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "delta-20260710",
+          "published_at": "2026-07-10",
+          "title": "Operator Balance Adjustments",
+          "url": "https://deltaforce.garena.com/en/news/announcement/A7WYBP",
+          "kind": "balance",
+          "summary_zh": "集中调整干员能力与对战平衡。",
+          "focus_tags": [
+            "干员平衡",
+            "对战"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        },
+        {
+          "update_id": "delta-20260709",
+          "published_at": "2026-07-09",
+          "title": "Rainbow Six Siege Collaboration",
+          "url": "https://deltaforce.garena.com/en/news/announcement/FVC2TN",
+          "kind": "event",
+          "summary_zh": "彩虹六号联动活动与主题内容。",
+          "focus_tags": [
+            "IP 联动",
+            "活动内容"
+          ],
+          "independently_fetchable": true,
+          "release_hierarchy": null
+        }
+      ],
+      "catalog_as_of": "2026-07-30",
+      "catalogued_updates": 5,
+      "fetchable_updates": 5,
+      "brief_status": "catalogued",
+      "trend_status": "pending",
+      "latest_run_id": null
+    }
+  ]
+}

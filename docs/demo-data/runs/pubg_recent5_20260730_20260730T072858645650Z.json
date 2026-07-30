@@ -1,0 +1,876 @@
+{
+  "data": {
+    "run_id": "pubg_recent5_20260730_20260730T072858645650Z",
+    "generated_at": "2026-07-30T07:28:58.647651+00:00",
+    "model": "deepseek-v4-flash",
+    "model_calls": 3,
+    "failure_trace": null,
+    "source_set_id": "pubg-recent-5",
+    "update_limit": 1,
+    "game_id": "pubg",
+    "source_metadata": [
+      {
+        "source_id": "pubg_20260714_422",
+        "role": "patch_fact",
+        "title": "Patch Notes - Update 42.2 - NEWS - PUBG: BATTLEGROUNDS",
+        "url": "https://pubg.com/en/news/10459",
+        "retrieved_at": "2026-07-30T07:28:20.817839+00:00"
+      },
+      {
+        "source_id": "pubg_20260616_421",
+        "role": "patch_fact",
+        "title": "Patch Notes - Update 42.1 - NEWS - PUBG: BATTLEGROUNDS",
+        "url": "https://www.pubg.com/en/news/10179",
+        "retrieved_at": "2026-07-30T07:28:21.310428+00:00"
+      },
+      {
+        "source_id": "pubg_20260512_412",
+        "role": "patch_fact",
+        "title": "Patch Notes - Update 41.2 - NEWS - PUBG: BATTLEGROUNDS",
+        "url": "https://www.pubg.com/en/news/10080",
+        "retrieved_at": "2026-07-30T07:28:21.548025+00:00"
+      },
+      {
+        "source_id": "pubg_20260408_411",
+        "role": "patch_fact",
+        "title": "Patch Notes - Update 41.1 - NEWS - PUBG: BATTLEGROUNDS",
+        "url": "https://pubg.com/en/news/9926",
+        "retrieved_at": "2026-07-30T07:28:21.751288+00:00"
+      },
+      {
+        "source_id": "pubg_20260310_402",
+        "role": "patch_fact",
+        "title": "Patch Notes - Update 40.2 - NEWS - PUBG: BATTLEGROUNDS",
+        "url": "https://pubg.com/en/news/9809?category=patch_notes",
+        "retrieved_at": "2026-07-30T07:28:21.917550+00:00"
+      }
+    ],
+    "project_profile": {
+      "project_id": "cf-reference",
+      "version": "0.1",
+      "name": "CF 经典爆破模式（虚拟画像）",
+      "summary_zh": "用于面试原型的可编辑参照画像：强调快节奏回合制爆破、清晰枪法反馈、低理解门槛和团队攻防。它不代表任何真实内部项目资料。",
+      "core_rules": [
+        "以经典爆破为主要参照场景",
+        "回合制攻防与经济/装备选择共同塑造局内节奏",
+        "击杀、下包、拆包和时间压力形成主要胜负路径"
+      ],
+      "design_priorities": [
+        "枪法反馈直接且易读",
+        "规则学习成本可控",
+        "攻防节奏清晰",
+        "改动需要兼顾普通玩家可感知性和竞技空间"
+      ],
+      "constraints": [
+        "当前仅为虚拟画像，之后由用户替换",
+        "不假设拥有彩六式干员技能系统",
+        "不得把竞品官方意图直接当成自身项目结论",
+        "画像修改必须由用户显式发布新版本"
+      ]
+    },
+    "workflow": {
+      "case_id": "pubg_recent5_20260730",
+      "status": "passed",
+      "revision_rounds": 0,
+      "extraction": {
+        "summary_zh": "更新42.2包含基础训练重做、新手训练、主机图形模式、世界地图新标签、消息轮盘改进、动作轮盘、标记改进、Hot Drop模式回归、新单人死斗模式、Taego和Rondo区域调整、武器池变化等。",
+        "facts": [
+          {
+            "id": "F-001",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "availability",
+            "before": null,
+            "after": "new step-by-step Basic Training added for beginners",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Basic Training Revamp",
+                "excerpt": "A step-by-step Basic Training has been added for beginners."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-002",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "entry method",
+            "before": "via Play → Training → Basic Training",
+            "after": "same as before: via Play → Training → Basic Training",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "You can enter the Basic Training the same way as before, via Play → Training → Basic Training"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-003",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "chapters count",
+            "before": null,
+            "after": "17",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "The tutorial consists of 17 chapters."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-004",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "clear rank system",
+            "before": null,
+            "after": "B/A/S/S+ based on checklist results",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "you will receive a total score based on your checklist results, which determines your Clear Rank (B/A/S/S+)"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-005",
+            "category": "gameplay",
+            "entity": "Basic Training",
+            "field": "rewards on chapter completion",
+            "before": null,
+            "after": "rewards granted based on Clear Rank when returning to Lobby",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "How the Basic Training Works",
+                "excerpt": "When you return to the Lobby after completing a chapter, rewards will be granted based on your Clear Rank."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-006",
+            "category": "gameplay",
+            "entity": "Beginner Training",
+            "field": "availability",
+            "before": null,
+            "after": "new Beginner Training added",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Beginner Training",
+                "excerpt": "Beginner Training has been added to help new players get up to speed quickly."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-007",
+            "category": "gameplay",
+            "entity": "Beginner Training",
+            "field": "entry method",
+            "before": null,
+            "after": "from Beginner Training menu at top of Lobby",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "You can enter Beginner Training from the Beginner Training menu at the top of the Lobby"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-008",
+            "category": "gameplay",
+            "entity": "Beginner Training",
+            "field": "availability to all players",
+            "before": null,
+            "after": "available to all players, not just new players",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "Beginner Training is available to all players, not just new players"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-009",
+            "category": "gameplay",
+            "entity": "Beginner Training",
+            "field": "mission duration",
+            "before": null,
+            "after": "missions provided through Day 14, must be completed within 30 days",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "Missions are provided through Day 14, and all missions must be completed within 30 days of starting Beginner Training."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-010",
+            "category": "gameplay",
+            "entity": "Beginner Training",
+            "field": "reward structure",
+            "before": null,
+            "after": "reward per daily mission, additional reward for completing all missions that day",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "You will earn a reward each time you complete a daily mission, and completing all missions for that day will grant an additional reward"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-011",
+            "category": "graphics",
+            "entity": "Console Graphics Mode",
+            "field": "options",
+            "before": null,
+            "after": "Resolution Priority (default) and Framerate Priority added",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Graphics Mode Options",
+                "excerpt": "Graphics Mode options are now available to support a higher-quality gameplay experience"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-012",
+            "category": "graphics",
+            "entity": "Console Graphics Mode",
+            "field": "Resolution Priority FPS",
+            "before": null,
+            "after": "up to 60 FPS",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Graphics Mode Options",
+                "excerpt": "Prioritizes image sharpness and graphical detail while maintaining stable performance at up to 60 FPS"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-013",
+            "category": "graphics",
+            "entity": "Console Graphics Mode",
+            "field": "Framerate Priority FPS",
+            "before": null,
+            "after": "up to 120 FPS",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Graphics Mode Options",
+                "excerpt": "Prioritizes smoother visuals and more responsive controls, supporting up to 120 FPS"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-014",
+            "category": "graphics",
+            "entity": "Console Graphics Mode",
+            "field": "supported platforms",
+            "before": null,
+            "after": "Xbox Series S, Xbox Series X, PlayStation 5, PlayStation 5 Pro",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Graphics Mode Options",
+                "excerpt": "Graphics Mode options can be set on Xbox Series S, Xbox Series X, PlayStation®5, PlayStation®5 Pro"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-015",
+            "category": "controls",
+            "entity": "Console Inventory Radio Message input",
+            "field": "button mapping",
+            "before": "L3",
+            "after": "R3",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "On the Inventory screen, the Radio Message input has been changed from L3 to R3."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-016",
+            "category": "controls",
+            "entity": "Console Inventory actions previously on R3",
+            "field": "button mapping",
+            "before": "R3",
+            "after": "L3",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "actions previously mapped to R3—using items, equipping or swapping weapon attachments, and switching slots—now use L3"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-017",
+            "category": "controls",
+            "entity": "Console vehicle Driver/Aim mode switch",
+            "field": "input",
+            "before": "R3 (hold)",
+            "after": "pressing R3 twice",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "While driving, the input for switching between Driver and Aim modes has been changed from R3 (hold) to pressing R3 twice"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-018",
+            "category": "controls",
+            "entity": "Console Preset Type C perspective switch",
+            "field": "input",
+            "before": "R3 (hold)",
+            "after": "D-pad Left (hold)",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "In Preset Type C, the perspective-switch function previously assigned to R3 (hold) has been changed to D-pad Left (hold)"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-019",
+            "category": "controls",
+            "entity": "Console World Map cursor marker placement",
+            "field": "input",
+            "before": null,
+            "after": "press R3 to place markers",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "When you open the World Map on console, you can now move the virtual cursor with the R Stick and press R3 to place markers and use other functions"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-020",
+            "category": "controls",
+            "entity": "Console Radio Message Radial close button",
+            "field": "input",
+            "before": null,
+            "after": "pressing B button closes it",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Console Key Changes",
+                "excerpt": "Pressing the B button while the Radio Message Radial is open will now close it"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-021",
+            "category": "world",
+            "entity": "Taego Go Dok area",
+            "field": "structure",
+            "before": null,
+            "after": "parts restructured",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego Area Updates",
+                "excerpt": "Parts of the Go Dok area have been restructured"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-022",
+            "category": "world",
+            "entity": "Taego Secret Room",
+            "field": "shelving layout",
+            "before": null,
+            "after": "changed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego Secret Room",
+                "excerpt": "The shelving layout in the Secret Room has been changed"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-023",
+            "category": "world",
+            "entity": "Taego Secret Room",
+            "field": "item spawns",
+            "before": null,
+            "after": "items that previously didn't spawn can now spawn: Ghillie Suits, Pickaxe, Jammer Pack, Folded Shield, Mountain Bike, Mortar, Repair Kit, M79, Stun Gun, Zipline Gun, Emergency Cover Flare",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego Secret Room",
+                "excerpt": "items that previously didn't spawn there can now spawn: Ghillie Suits, Pickaxe, Jammer Pack, Folded Shield, Mountain Bike, Mortar, Repair Kit, M79, Stun Gun, Zipline Gun, and Emergency Cover Flare"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-024",
+            "category": "world",
+            "entity": "Taego weapon spawn pool",
+            "field": "added weapons",
+            "before": null,
+            "after": "Vector, ACE32, M24, Kar98k, Micro UZI, UMP, S12K",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego Secret Room",
+                "excerpt": "Added: Vector, ACE32, M24, Kar98k, Micro UZI, UMP, S12K"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-025",
+            "category": "world",
+            "entity": "Taego weapon spawn pool",
+            "field": "removed weapons",
+            "before": null,
+            "after": "K2, VSS, S686",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Taego Secret Room",
+                "excerpt": "Removed: K2, VSS, S686"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-026",
+            "category": "world",
+            "entity": "Rondo",
+            "field": "new roads",
+            "before": null,
+            "after": "added to improve traversal routes",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Area Updates",
+                "excerpt": "New roads have been added to improve traversal routes"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-027",
+            "category": "world",
+            "entity": "Rondo",
+            "field": "water depth adjustment",
+            "before": null,
+            "after": "adjusted in certain areas to make them easier to cross",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Area Updates",
+                "excerpt": "the water depth in certain areas has been adjusted to make them easier to cross"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-028",
+            "category": "world",
+            "entity": "Rondo",
+            "field": "ridgeline adjustments",
+            "before": null,
+            "after": "slight adjustments to certain ridgelines that were difficult to utilize",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Area Updates",
+                "excerpt": "Slight adjustments have been made to certain ridgelines that were difficult to utilize"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-029",
+            "category": "world",
+            "entity": "Rondo",
+            "field": "building removal",
+            "before": null,
+            "after": "underutilized buildings in peripheral areas removed",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Area Updates",
+                "excerpt": "Underutilized buildings in peripheral areas have been removed"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-030",
+            "category": "world",
+            "entity": "Rondo",
+            "field": "building adjustments",
+            "before": null,
+            "after": "placement and structure of certain buildings adjusted, new buildings added to some areas",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Area Updates",
+                "excerpt": "the placement and structure of certain buildings have been adjusted, and new buildings have been added to some areas"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-031",
+            "category": "world",
+            "entity": "Rondo Secret Room",
+            "field": "care package weapon spawn",
+            "before": "had a chance to spawn in each weapon category slot",
+            "after": "only from dedicated Care Package weapon slot",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Secret Room",
+                "excerpt": "Care Package weapons previously had a chance to spawn in each weapon category slot. They now have a chance to spawn only from the dedicated Care Package weapon slot"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-032",
+            "category": "world",
+            "entity": "Rondo weapon spawn pool",
+            "field": "added weapons",
+            "before": null,
+            "after": "S12K, UMP, MP5K, JS9",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Secret Room",
+                "excerpt": "Added: S12K, UMP, MP5K, JS9"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-033",
+            "category": "world",
+            "entity": "Rondo weapon spawn pool",
+            "field": "removed weapons",
+            "before": null,
+            "after": "VSS",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Rondo Secret Room",
+                "excerpt": "Removed: VSS"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-034",
+            "category": "ui",
+            "entity": "World Map",
+            "field": "new tabs",
+            "before": null,
+            "after": "Map, Missions, and Match Log tabs added",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "World Map",
+                "excerpt": "New Map, Missions, and Match Log tabs have been added to the World Map screen"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-035",
+            "category": "ui",
+            "entity": "World Map",
+            "field": "PC shortcuts",
+            "before": null,
+            "after": "Map: M, Missions: U, Match Log: Y",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "World Map",
+                "excerpt": "(PC) Shortcuts Map: M Missions: U Match Log: Y"
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-036",
+            "category": "ui",
+            "entity": "System Menu",
+            "field": "removed items",
+            "before": null,
+            "after": "Match Log and Mission List removed from System Menu accessed via ESC key",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "World Map",
+                "excerpt": "The Match Log and Mission List have been removed from the System Menu accessed via the ESC key."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-037",
+            "category": "ui",
+            "entity": "Message Radial",
+            "field": "display change",
+            "before": "text only",
+            "after": "icons with text shown together in center",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Message Radial: General Improvements",
+                "excerpt": "Radio messages, previously shown as text only, are now displayed as icons, with each icon's corresponding message text shown together in the center."
+              }
+            ],
+            "display_group": "main"
+          },
+          {
+            "id": "F-038",
+            "category": "gameplay",
+            "entity": "Beginner Training",
+            "field": "previous tutorial rewards",
+            "before": null,
+            "after": "previously unclaimed tutorial rewards will no longer be available after Update 42.2",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "About Beginner Training",
+                "excerpt": "Any previously unclaimed tutorial rewards will no longer be available after Update 42.2 goes live"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-039",
+            "category": "ui",
+            "entity": "Out-Game Loading Speed",
+            "field": "improvement",
+            "before": null,
+            "after": "improved page navigation speed for certain out-game pages",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Out-Game: Loading Speed Improvements",
+                "excerpt": "Improved page navigation speed for certain out-game pages"
+              }
+            ],
+            "display_group": "appendix"
+          },
+          {
+            "id": "F-040",
+            "category": "world",
+            "entity": "Erangel Hall of Fame",
+            "field": "update",
+            "before": null,
+            "after": "updated to celebrate FULL SENSE's PGC 2025 victory",
+            "evidence": [
+              {
+                "source_id": "pubg_20260714_422",
+                "locator": "Erangel Hall of Fame",
+                "excerpt": "The Erangel Hall of Fame has been updated to celebrate FULL SENSE's PGC 2025 victory."
+              }
+            ],
+            "display_group": "appendix"
+          }
+        ],
+        "official_intents": []
+      },
+      "analysis": {
+        "executive_summary_zh": "基于PUBG Update 42.2，竞品在新手引导、主机性能、地图迭代和UI易用性上持续投入，这些方向对CF经典爆破模式的新手留存、平台适配和局内信息清晰度有参考价值。",
+        "items": [
+          {
+            "id": "A-001",
+            "title_zh": "新手引导体系化可提升留存",
+            "conclusion_zh": "PUBG新增分步基础训练（17章）和14天新手训练，通过分级奖励（B/A/S/S+）和限时任务激励，有效降低入门门槛。CF经典爆破可借鉴类似的分阶段教学+奖励机制，帮助新玩家快速掌握下包、拆包、经济管理等核心规则。",
+            "fact_ids": [
+              "F-001",
+              "F-003",
+              "F-004",
+              "F-005",
+              "F-006",
+              "F-009",
+              "F-010"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破同样需要低学习成本，但回合制经济系统比PUBG更复杂，需调整任务节奏和奖励类型以匹配爆破模式节奏。"
+          },
+          {
+            "id": "A-002",
+            "title_zh": "主机端画质与帧率选项提升平台适配",
+            "conclusion_zh": "PUBG在Xbox Series X|S和PS5上提供分辨率优先（60 FPS）和帧率优先（120 FPS）选项，兼顾画质与流畅度。CF经典爆破若登陆主机，可参考此方案满足不同玩家偏好，尤其帧率优先对竞技玩家有利。",
+            "fact_ids": [
+              "F-011",
+              "F-012",
+              "F-013",
+              "F-014"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破若移植主机，需考虑性能优化，但爆破模式对帧率敏感度高于PUBG，建议默认帧率优先。"
+          },
+          {
+            "id": "A-003",
+            "title_zh": "地图迭代聚焦可玩性与资源平衡",
+            "conclusion_zh": "PUBG对Taego和Rondo进行结构调整（道路、建筑、水深、武器池），移除低利用率建筑并调整秘密房间掉落。CF经典爆破可定期调整地图掩体、包点布局和武器刷新，维持攻防平衡与新鲜感。",
+            "fact_ids": [
+              "F-021",
+              "F-022",
+              "F-024",
+              "F-025",
+              "F-026",
+              "F-027",
+              "F-028",
+              "F-029",
+              "F-030",
+              "F-031",
+              "F-032",
+              "F-033"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破地图较小且对称性要求高，调整需更谨慎，但移除冷门区域和优化资源分布思路通用。"
+          },
+          {
+            "id": "A-004",
+            "title_zh": "UI整合与快捷操作提升信息效率",
+            "conclusion_zh": "PUBG将任务和比赛记录整合到世界地图标签页，并优化消息轮盘（图标+文字）。CF经典爆破可考虑将任务、战绩、商店等入口整合至主界面，并优化快捷指令（如报点、请求经济）的视觉反馈。",
+            "fact_ids": [
+              "F-034",
+              "F-035",
+              "F-036",
+              "F-037"
+            ],
+            "confidence": "high",
+            "transferability": "conditional",
+            "rationale_zh": "CF经典爆破局内信息密度高，整合UI可减少干扰，但需保留核心战斗信息的即时性。"
+          }
+        ],
+        "trend_summary_zh": "竞品在多个版本中持续强化新手体验、主机性能优化、地图迭代和UI易用性，整体方向为降低门槛与提升竞技体验并重。",
+        "trend_signals": [
+          {
+            "dimension": "onboarding_experience",
+            "label_zh": "上手体验",
+            "direction": "strengthening",
+            "summary_zh": "从Update 40.2到42.2，新手引导从基础训练扩展到14天新手任务，奖励体系逐步完善，表明竞品将新手留存作为长期重点。",
+            "fact_ids": [
+              "F-001",
+              "F-003",
+              "F-004",
+              "F-005",
+              "F-006",
+              "F-009",
+              "F-010"
+            ],
+            "update_count": 1
+          },
+          {
+            "dimension": "platform_performance",
+            "label_zh": "稳定性",
+            "direction": "strengthening",
+            "summary_zh": "Update 42.2新增主机图形模式选项（60/120 FPS），结合此前版本对性能的持续优化，显示竞品在主机平台投入增加。",
+            "fact_ids": [
+              "F-011",
+              "F-012",
+              "F-013",
+              "F-014"
+            ],
+            "update_count": 1
+          },
+          {
+            "dimension": "map_evolution",
+            "label_zh": "长线运营",
+            "direction": "strengthening",
+            "summary_zh": "多个版本对Taego和Rondo进行结构调整、武器池更新和秘密房间调整，表明竞品通过地图迭代维持新鲜感。",
+            "fact_ids": [
+              "F-021",
+              "F-022",
+              "F-024",
+              "F-025",
+              "F-026",
+              "F-027",
+              "F-028",
+              "F-029",
+              "F-030",
+              "F-031",
+              "F-032",
+              "F-033"
+            ],
+            "update_count": 1
+          }
+        ]
+      },
+      "review": {
+        "status": "pass",
+        "summary_zh": "审核通过。所有事实均有官方来源支持，分析结论基于存在的事实，未发现事实错误、证据缺失或推断越过证据边界的问题。",
+        "issues": []
+      },
+      "trace": [
+        {
+          "stage": "extractor",
+          "action": "initial_extract",
+          "round": 0,
+          "summary_zh": "完成事实与官方意图抽取",
+          "recorded_at": "2026-07-30T07:28:47.249359Z"
+        },
+        {
+          "stage": "analyst",
+          "action": "initial_analysis",
+          "round": 0,
+          "summary_zh": "完成项目适配分析",
+          "recorded_at": "2026-07-30T07:28:56.693045Z"
+        },
+        {
+          "stage": "reviewer",
+          "action": "review",
+          "round": 0,
+          "summary_zh": "审核通过。所有事实均有官方来源支持，分析结论基于存在的事实，未发现事实错误、证据缺失或推断越过证据边界的问题。",
+          "recorded_at": "2026-07-30T07:28:58.645650Z"
+        }
+      ]
+    }
+  }
+}

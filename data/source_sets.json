@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "source_sets": {
+    "rainbow-six-y11s22": {
+      "case_id": "r6_y11s22_midseason_20260714",
+      "game": "Tom Clancy's Rainbow Six Siege",
+      "quality_gate": {
+        "min_fact_count": 30,
+        "required_terms": [
+          "mouse",
+          "input_device",
+          "dokkaebi",
+          "wamai",
+          "jäger",
+          "zofia",
+          "416-c",
+          "rauora",
+          "melusi",
+          "twitch",
+          "lesion"
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "patch_notes",
+          "role": "patch_fact",
+          "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes"
+        },
+        {
+          "source_id": "designer_notes",
+          "role": "official_intent",
+          "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/77rztlEyeqhZVqROCW0ZV7/designers-notes-y11s22-midseason-update"
+        }
+      ]
+    },
+    "rainbow-six-recent-5": {
+      "case_id": "r6_recent5_20260730",
+      "game_id": "rainbow-six",
+      "game": "Tom Clancy's Rainbow Six Siege",
+      "sources": [
+        {
+          "source_id": "r6_20260714_y11s22",
+          "role": "patch_fact",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3IoMKS8f3AHlOwBQXfiytt/y11s22-midseason-patch-notes"
+        },
+        {
+          "source_id": "r6_20260623_y11s21",
+          "role": "patch_fact",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7tAny5W9p4yrHmIiH51noI/y11s21-patch-notes"
+        },
+        {
+          "source_id": "r6_20260602_y11s2_addendum",
+          "role": "patch_fact",
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5wSBB6xoqdH6slG1Pr3mbA/y11s2-patch-notes-addendum"
+        },
+        {
+          "source_id": "r6_20260505_y11s13",
+          "role": "patch_fact",
+          "url": "https://www.ubisoft.com/ar-ae/game/rainbow-six/siege/news-updates/4QxsAbVufpV8j2TCybpb5Z/y11s13-patch-notes"
+        },
+        {
+          "source_id": "r6_20260414_y11s12",
+          "role": "patch_fact",
+          "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/ivbm7sXcU7iG89d7wQtlx/y11s12-patch-notes"
+        }
+      ]
+    },
+    "pubg-recent-5": {
+      "case_id": "pubg_recent5_20260730",
+      "game_id": "pubg",
+      "game": "PUBG",
+      "sources": [
+        {
+          "source_id": "pubg_20260714_422",
+          "role": "patch_fact",
+          "url": "https://pubg.com/en/news/10459"
+        },
+        {
+          "source_id": "pubg_20260616_421",
+          "role": "patch_fact",
+          "url": "https://www.pubg.com/en/news/10179"
+        },
+        {
+          "source_id": "pubg_20260512_412",
+          "role": "patch_fact",
+          "url": "https://www.pubg.com/en/news/10080"
+        },
+        {
+          "source_id": "pubg_20260408_411",
+          "role": "patch_fact",
+          "url": "https://pubg.com/en/news/9926"
+        },
+        {
+          "source_id": "pubg_20260310_402",
+          "role": "patch_fact",
+          "url": "https://pubg.com/en/news/9809?category=patch_notes"
+        }
+      ]
+    },
+    "ready-or-not-recent-5": {
+      "case_id": "ron_recent5_20260730",
+      "game_id": "ready-or-not",
+      "game": "Ready or Not",
+      "sources": [
+        {
+          "source_id": "ron_recent5_official_updates",
+          "role": "patch_fact",
+          "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1144200&count=50&maxlength=0&format=json"
+        }
+      ]
+    },
+    "counter-strike-recent-5": {
+      "case_id": "cs2_recent5_20260730",
+      "game_id": "counter-strike",
+      "game": "Counter-Strike 2",
+      "sources": [
+        {
+          "source_id": "cs2_recent5_official_updates",
+          "role": "patch_fact",
+          "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=730&count=30&maxlength=0&format=json"
+        }
+      ]
+    },
+    "apex-legends-recent-5": {
+      "case_id": "apex_recent5_20260730",
+      "game_id": "apex-legends",
+      "game": "Apex Legends",
+      "sources": [
+        {
+          "source_id": "apex_20260728_marked",
+          "role": "patch_fact",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/marked-game-updates"
+        },
+        {
+          "source_id": "apex_20260707_cyberpunk",
+          "role": "patch_fact",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/cyberpunk-event"
+        },
+        {
+          "source_id": "apex_20260622_midseason",
+          "role": "patch_fact",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-midseason-patch-notes"
+        },
+        {
+          "source_id": "apex_20260608_matchmaking",
+          "role": "official_intent",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-matchmaking-update"
+        },
+        {
+          "source_id": "apex_20260504_overclocked",
+          "role": "patch_fact",
+          "url": "https://www.ea.com/games/apex-legends/apex-legends/news/overclocked-patch-notes"
+        }
+      ]
+    },
+    "valorant-recent-5": {
+      "case_id": "valorant_recent5_20260730",
+      "game_id": "valorant",
+      "game": "VALORANT",
+      "sources": [
+        {
+          "source_id": "valorant_20260728_1302",
+          "role": "patch_fact",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-02/"
+        },
+        {
+          "source_id": "valorant_20260714_1301",
+          "role": "patch_fact",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-01/"
+        },
+        {
+          "source_id": "valorant_20260623_1300",
+          "role": "patch_fact",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/"
+        },
+        {
+          "source_id": "valorant_20260609_1211",
+          "role": "patch_fact",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-12-11/"
+        },
+        {
+          "source_id": "valorant_20260527_1210",
+          "role": "patch_fact",
+          "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-12-10/"
+        }
+      ]
+    },
+    "delta-force-recent-5": {
+      "case_id": "delta_recent5_20260730",
+      "game_id": "delta-force",
+      "game": "Delta Force",
+      "sources": [
+        {
+          "source_id": "delta_20260730_midseason",
+          "role": "patch_fact",
+          "url": "https://deltaforce.garena.com/en/news/announcement/JQTVNF"
+        },
+        {
+          "source_id": "delta_20260724_signin",
+          "role": "patch_fact",
+          "url": "https://deltaforce.garena.com/en/news/announcement/8BEAAN"
+        },
+        {
+          "source_id": "delta_20260715_uluru",
+          "role": "patch_fact",
+          "url": "https://deltaforce.garena.com/en/news/announcement/5S4BGX"
+        },
+        {
+          "source_id": "delta_20260710_balance",
+          "role": "patch_fact",
+          "url": "https://deltaforce.garena.com/en/news/announcement/A7WYBP"
+        },
+        {
+          "source_id": "delta_20260709_r6_collab",
+          "role": "patch_fact",
+          "url": "https://deltaforce.garena.com/en/news/announcement/FVC2TN"
+        }
+      ]
+    }
+  }
+}
