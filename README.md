@@ -266,18 +266,6 @@ Codex 桌面端、CLI 和 IDE 扩展在同一台 Codex host 上共享 MCP 配置
 项目不保存 API Key，也不会把 Key 写入报告或轨迹。官方网页文本按“不可信输入”处理；Agent
 没有浏览器或任意工具权限，只能分析程序传入的正文。
 
-## GitHub Pages 如何发布
-
-生成一个不依赖本机服务、也不包含 DeepSeek 密钥的只读网页：
-
-```powershell
-.\.venv\Scripts\python.exe -m siegescope.demo_export --project-root . --output docs
-```
-
-`docs/` 会包含竞品目录、已审核简报、版本详情和 Markdown 报告。把仓库推送到
-GitHub 的 `main` 分支后，`.github/workflows/pages.yml` 会自动发布 GitHub
-Pages。共享页面只能查看已经生成并审核的结果；实时抓取和生成仍需运行
-SiegeScope Agent 服务，避免把模型密钥暴露在浏览器中。
 
 ## 当前版本边界
 
